@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1F3864">
+<meta name="theme-color" content="#0c1a3d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -275,6 +275,79 @@ td.l{text-align:left}
  #login .chips span{backdrop-filter:blur(3px)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== student photo on card (print + screen) ===== */
+.card .iw{display:flex;align-items:flex-start}.card .iw .info{flex:1;min-width:0}
+.card .pho{flex:0 0 30mm;width:30mm;height:40mm;margin:3mm 0 0 2.5mm;border:.4mm solid var(--navy);overflow:hidden;background:#fff}
+.card .pho img{display:block;width:100%;height:100%;object-fit:cover}
+/* ===== PREMIUM LOOK v2 (screen only) ===== */
+@media screen{
+:root{--ink:#0c1a3d;--br:#2b4fc4;--br2:#6a5cff;--tl:#10b8a6;--gd:#f4b942;--mu:#6a7596;--bd:rgba(30,50,110,.12);--sh:0 12px 32px -14px rgba(20,35,90,.32);--fd:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+html,body{font-family:Inter,"SF Pro Text",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(900px 520px at 6% -6%,rgba(106,92,255,.17),transparent 60%),radial-gradient(800px 480px at 100% 0,rgba(16,184,166,.15),transparent 55%),#f3f5fb fixed}
+header#top{background:rgba(255,255,255,.74);color:var(--ink);backdrop-filter:blur(18px) saturate(1.7);-webkit-backdrop-filter:blur(18px) saturate(1.7);border-bottom:1px solid var(--bd);box-shadow:0 1px 0 rgba(255,255,255,.7) inset}
+header#top::after{display:none}
+header#top button{background:#fff;color:var(--ink);border:1px solid var(--bd);box-shadow:0 3px 10px -4px rgba(20,35,90,.25)}
+header#top #title{font-family:var(--fd);font-size:19px;font-weight:700;letter-spacing:0}
+main#app{max-width:1100px;padding:16px 14px calc(112px + env(safe-area-inset-bottom))}
+.card-box{background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:var(--sh);padding:18px;transition:box-shadow .2s,transform .2s}
+.card-box h3{font-family:var(--fd);font-size:17px;color:var(--ink)}
+.card-box h3::before{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--br),var(--tl))}
+label{color:var(--mu);font-size:11.5px;text-transform:uppercase;letter-spacing:.6px}
+input,select,textarea{background:#fff;border:1.5px solid #dbe1f1;border-radius:14px;padding:12px 13px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--br);box-shadow:0 0 0 4px rgba(43,79,196,.14)}
+select{appearance:none;-webkit-appearance:none;padding-right:36px;background:#fff url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%236a7596%22 stroke-width=%223%22><polyline points=%226 9 12 15 18 9%22/></svg>') no-repeat right 13px center/14px}
+button.btn{border-radius:14px;background:linear-gradient(135deg,#1b2f6b,var(--br) 62%,var(--br2));box-shadow:0 10px 20px -10px rgba(43,79,196,.8);padding:13px 18px}
+button.btn.alt{background:rgba(255,255,255,.9);color:var(--br);border:1.5px solid rgba(43,79,196,.3);box-shadow:none}
+button.btn.red{background:linear-gradient(135deg,#c0192f,#ef4d5f);box-shadow:0 10px 20px -10px rgba(220,40,60,.8)}
+@media(hover:hover){button.btn:hover{transform:translateY(-1px)}.card-box:hover{box-shadow:0 16px 38px -14px rgba(20,35,90,.4)}}
+.pill{background:linear-gradient(135deg,#e9eeff,#dfe6fb);color:var(--br)}
+table.t{border-radius:14px;overflow:hidden;border-collapse:separate;border-spacing:0}
+table.t th{background:linear-gradient(180deg,#f1f4fd,#e3e9fa);color:var(--ink);border-color:#dbe1f1}table.t td{border-color:#e6eaf6}
+.stu{border-bottom:1px solid #e8ecf8;gap:10px}.stu input{border-radius:12px}
+.stu button.a{border-radius:12px;border-color:#dbe1f1}
+#toast{bottom:104px;background:rgba(12,26,61,.92);backdrop-filter:blur(10px);border-radius:18px}
+.hero2{border-radius:28px;padding:22px 20px 18px;background:radial-gradient(420px 220px at 90% -10%,rgba(244,185,66,.35),transparent 60%),linear-gradient(135deg,#0c1a3d,#23399a 58%,#0e9f93);box-shadow:0 24px 48px -22px rgba(20,40,120,.75)}
+.hgreet{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#f8dd9a;margin-bottom:6px}
+.hname{font-family:var(--fd);font-size:25px;font-weight:700}
+.hchips span,.lchip{backdrop-filter:blur(8px)}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.tile{align-items:flex-start;text-align:left;gap:12px;padding:16px;border-radius:24px;background:rgba(255,255,255,.8);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.95);box-shadow:var(--sh)}
+@media(hover:hover){.tile:hover{transform:translateY(-4px);box-shadow:0 22px 40px -16px rgba(20,35,90,.45)}}
+.tile .ic{width:48px;height:48px;border-radius:16px}.tile .ic .sv{width:24px;height:24px}
+.tile .tl{font-size:15px;color:var(--ink)}.tile .td{font-size:11.5px;font-weight:500;color:var(--mu);margin-top:-8px;line-height:1.3}
+/* dock navigation */
+#dock{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));z-index:40;display:none;gap:2px;padding:6px;border-radius:26px;background:rgba(255,255,255,.8);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.95);box-shadow:0 18px 44px -12px rgba(15,30,90,.5)}
+body.in #dock{display:flex}
+#dock button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 14px;border-radius:20px;font:700 10.5px/1 inherit;color:var(--mu);transition:all .2s;min-width:62px}
+#dock button.on{background:linear-gradient(135deg,#1b2f6b,var(--br));color:#fff;box-shadow:0 8px 16px -8px rgba(43,79,196,.9)}
+#dock .sv{width:21px;height:21px}
+#instBar{bottom:100px}
+@media(min-width:1000px){#dock{left:18px;top:86px;bottom:auto;transform:none;flex-direction:column;width:88px}main#app{padding-left:122px;max-width:1240px}#toast{bottom:28px}#instBar{left:auto;right:16px;width:380px;bottom:16px}}
+/* login */
+#login{background:radial-gradient(700px 400px at 85% 8%,rgba(244,185,66,.28),transparent 60%),radial-gradient(600px 420px at 0 100%,rgba(16,184,166,.35),transparent 60%),linear-gradient(140deg,#060d28,#13265f 48%,#2b4fc4)}
+#login h1{font-family:var(--fd);letter-spacing:.16em;font-weight:700}
+#login form{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:26px 22px;backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5)}
+#login input{background:rgba(255,255,255,.96);border-radius:14px}
+#login label{color:#cfdcff}
+#login .go{background:linear-gradient(135deg,#f7cf6a,#f08a3c);color:#2b1a00;animation:none;box-shadow:0 14px 28px -10px rgba(244,160,60,.8)}
+/* student avatars + photo studio */
+.av{position:relative;flex:0 0 auto;width:46px;height:46px;border-radius:15px;border:0;padding:0;overflow:hidden;background:linear-gradient(135deg,var(--br),var(--br2));color:#fff;font-weight:800;font-size:15px;box-shadow:0 8px 16px -8px rgba(43,79,196,.8)}
+.av img{width:100%;height:100%;object-fit:cover;display:block}
+.av i{position:absolute;right:0;bottom:0;width:19px;height:19px;border-radius:9px 0 0 0;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center}.av i .sv{width:11px;height:11px}
+.pm{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center;background:rgba(8,16,44,.55);backdrop-filter:blur(6px);opacity:0;transition:opacity .25s}.pm.on{opacity:1}
+.ps{width:100%;max-width:440px;max-height:96vh;overflow:auto;background:rgba(255,255,255,.95);border-radius:30px 30px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom));transform:translateY(46px);transition:transform .32s cubic-bezier(.2,.8,.2,1);box-shadow:0 -24px 60px rgba(8,16,44,.4)}
+.pm.on .ps{transform:none}
+@media(min-width:600px){.pm{align-items:center}.ps{border-radius:30px}}
+.pt{display:flex;justify-content:space-between;align-items:center}.pt b{font-family:var(--fd);font-size:18px}.pt small{display:block;color:var(--mu);font-size:12px}
+.px{border:0;background:#eef1fa;width:38px;height:38px;border-radius:50%;font-size:24px;color:var(--ink)}
+.pstage{position:relative;width:min(270px,70vw);aspect-ratio:3/4;margin:16px auto;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -14px rgba(15,30,90,.6);background:#e9edf8}
+.pstage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.pg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:100% 33.333%,33.333% 100%;border-radius:22px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.8)}
+.pe{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#dfe6fb,#efe9ff);color:var(--br);font-size:60px;font-weight:800}.pe p{margin:0;font-size:12px;font-weight:600;color:var(--mu)}.pe:empty{display:none}
+.pz{display:flex;align-items:center;gap:10px}.pz label{margin:0}.pz input{padding:0;border:0;box-shadow:none;accent-color:var(--br)}
+.pb{display:flex;flex-direction:column;gap:6px;margin-top:12px}.pb .btn{width:100%;margin:0}
+}
 </style></head>
 <body>
 <div id="login">
@@ -534,7 +607,7 @@ function initCloud() {
 
 /* ================= LOGIN SCREEN ================= */
 function showLogin() {
-  ROLE = ''; const lg = document.getElementById('login'); lg.style.display = 'flex'; lg.scrollTop = 0;
+  ROLE = ''; document.body.classList.remove('in'); const lg = document.getElementById('login'); lg.style.display = 'flex'; lg.scrollTop = 0;
   document.getElementById('lu').value = ''; document.getElementById('lp').value = ''; document.getElementById('lerr').textContent = '';
 }
 function afterLogin(role) {
@@ -581,7 +654,7 @@ function go(name, p, noPush) {
   $('#title').textContent = fn.title || '';
   app().innerHTML = '';
   fn.render(app(), ui.cur.p);
-  window.scrollTo(0, 0);
+  window.scrollTo(0, 0); dockSync(name);
 }
 function back() { const prev = ui.stack.pop(); if (prev) go(prev.name, prev.p, true); else go('home', {}, true); }
 function classSelect(id, val) {
@@ -648,10 +721,10 @@ SCREENS.home = {
       else if (lic.days <= 7) warn = `<div class="lbox warn">${ic('shield')}<div><b>Licence ends in ${lic.days} day(s)</b> (${esc(fmtDate(lic.exp))}).</div></div>`; }
     const nStu = D.classes.reduce((a, c) => a + c.students.length, 0), role = isAdmin() ? 'Administrator' : (ROLE === 'supervisor' ? 'Supervisor' : 'User');
     const chip = lic.exp ? `<span class="lchip ${lic.expired ? 'bad' : lic.days <= 7 ? 'warn' : 'ok'}">${ic('shield')} ${lic.expired ? 'Licence expired ' + esc(fmtDate(lic.exp)) : 'Licence until ' + esc(fmtDate(lic.exp)) + ' (' + lic.days + ' day' + (lic.days === 1 ? '' : 's') + ' left)'}</span>` : '';
-    el.innerHTML = `${warn}<div class="hero2"><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div>
+    el.innerHTML = `${warn}<div class="hero2"><div class="hgreet">${greet()}, ${role}</div><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div>
       <div class="hchips"><span>${ic('classes')} ${D.classes.length} class(es)</span><span>${ic('students')} ${nStu} student(s)</span><span>${ic('user')} ${role}</span></div>
       <div class="hstat"><span id="syncst" data-st="${CLOUD.state}">${esc(syncText())}</span>${chip}</div></div>
-    <div class="tiles">${tiles.map((t, i) => { const c = TILE_COLORS[t[0]] || ['#2F5597', '#4C7BD1']; return `<div class="tile" data-go="${t[0]}" style="--c1:${c[0]};--c2:${c[1]};animation-delay:${i * 45}ms"><div class="ic" style="animation-delay:${i * 45}ms">${ic(t[0])}</div><div class="tl">${t[2]}</div></div>`; }).join('')}</div>
+    <div class="tiles">${tiles.map((t, i) => { const c = TILE_COLORS[t[0]] || ['#2F5597', '#4C7BD1']; return `<div class="tile" data-go="${t[0]}" style="--c1:${c[0]};--c2:${c[1]};animation-delay:${i * 45}ms"><div class="ic" style="animation-delay:${i * 45}ms">${ic(t[0])}</div><div class="tl">${t[2]}</div><div class="td">${TD[t[0]] || ''}</div></div>`; }).join('')}</div>
     <button class="btn alt lo" id="logout" style="width:100%;margin-top:14px">${ic('logout')} Log out</button>
     <div class="muted" style="text-align:center;margin-top:14px">Developer : Ahmed Fraz</div>
     <div id="inst"></div>`;
@@ -791,7 +864,7 @@ SCREENS.students = {
       <div class="card-box"><h3>${esc(c.name)} - ${c.students.length} / ${MAXSTU} students</h3>
         <label>Student name</label><input id="sn"><label>Father name</label><input id="sf"><button class="btn" id="addS">Add student</button>
         <label>Or paste many (one per line: name, father name)</label><textarea id="bulk" placeholder="ALI AHMAD, AHMAD KHAN"></textarea><button class="btn alt" id="addB">Add pasted list</button></div>
-        <div class="card-box">${c.students.map((s, i) => `<div class="stu"><div class="no">${rollOf(s, i)}</div><div class="nm">${esc(s.name)}<small>${esc(s.father)}</small></div><button class="btn small alt" data-e="${i}" style="margin:0">Edit</button><button class="btn small red" data-d="${i}" style="margin:0">X</button></div>`).join('') || '<div class="muted">No students yet.</div>'}</div>`;
+        <div class="card-box">${c.students.map((s, i) => `<div class="stu"><div class="no">${rollOf(s, i)}</div><button class="av" data-p="${i}" aria-label="Student photo">${avHTML(s)}</button><div class="nm">${esc(s.name)}<small>${esc(s.father)}</small></div><button class="btn small alt" data-e="${i}" style="margin:0">Edit</button><button class="btn small red" data-d="${i}" style="margin:0">X</button></div>`).join('') || '<div class="muted">No students yet.</div>'}</div>`;
       $('#xf').onchange = async e => { const f = e.target.files[0]; if (!f) return; const box = $('#xres'); box.innerHTML = '<div class="muted">Reading file...</div>';
         try { const data = await readStudentsFile(f); const plan = planStudentImport(data, ui.cls); if (!plan.length) { box.innerHTML = '<div class="muted" style="color:#C00000">No students found in this file.</div>'; return; }
           box.innerHTML = `<table class="t" style="margin-top:8px"><tr><th>Class</th><th>In file</th><th>New</th></tr>${plan.map(p => `<tr><td>${esc(p.name)}${p.exists ? '' : ' <span class="pill">new class</span>'}</td><td>${p.list.length}</td><td>${p.fresh}</td></tr>`).join('')}</table>
@@ -801,8 +874,9 @@ SCREENS.students = {
         } catch (err) { box.innerHTML = '<div class="muted" style="color:#C00000">Could not read this file: ' + esc(err.message || err) + '</div>'; } };
       $('#addS').onclick = () => { const n = $('#sn').value.trim(); if (!n) return; if (c.students.length >= MAXSTU) return toast('Maximum ' + MAXSTU + ' students per class'); c.students.push({ id: uid(), name: n, father: $('#sf').value.trim(), marks: {} }); save(); draw(); };
       $('#addB').onclick = () => { let add = 0; $('#bulk').value.split('\n').forEach(line => { line = line.trim(); if (!line || c.students.length >= MAXSTU) return; const parts = line.split(/\t|,|;/); c.students.push({ id: uid(), name: (parts[0] || '').trim(), father: (parts[1] || '').trim(), marks: {} }); add++; }); save(); toast(add + ' students added'); draw(); };
+      $$('[data-p]').forEach(b => b.onclick = () => photoStudio(c.students[+b.dataset.p], draw));
       $$('[data-e]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.e]; const n = prompt('Student name', s.name); if (n === null) return; const f = prompt('Father name', s.father); s.name = n.trim() || s.name; if (f !== null) s.father = f.trim(); save(); draw(); });
-      $$('[data-d]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.d]; if (confirm('Delete ' + s.name + '? Roll numbers after this student will change.')) { c.students.splice(+b.dataset.d, 1); save(); draw(); } });
+      $$('[data-d]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.d]; if (confirm('Delete ' + s.name + '? Roll numbers after this student will change.')) { phDel(s.id); c.students.splice(+b.dataset.d, 1); save(); draw(); } });
     };
     if ($('#cs')) { $('#cs').onchange = e => { ui.cls = e.target.value; draw(); }; draw(); }
   }
@@ -1236,12 +1310,14 @@ async function cardsXlsx(comp, list) {
     const lab = (rr, c1, c2, t) => xPut(ws, rr, c1, rr, c2, t, { size: 11, bold: true, color: X_NAVY, h: 'left', indent: 1, box: true, boxColor: X_NAVY });
     const val = (rr, c1, c2, t) => xPut(ws, rr, c1, rr, c2, t, { size: 12, bold: true, box: true, boxColor: X_NAVY });
     const pos = (r.pos === '----' || !r.pos) ? '-' : r.pos;
-    lab(k0, 1, 2, "STUDENT'S NAME:"); val(k0, 3, 7, r.st.name);
-    lab(k0 + 1, 1, 2, "FATHER'S NAME:"); val(k0 + 1, 3, 7, r.st.father);
+    const pb = await phB64(r.st.id), hasP = !!pb, nE = hasP ? 6 : 7;
+    lab(k0, 1, 2, "STUDENT'S NAME:"); val(k0, 3, nE, r.st.name);
+    lab(k0 + 1, 1, 2, "FATHER'S NAME:"); val(k0 + 1, 3, nE, r.st.father);
+    if (hasP) { xBox(ws, k0, 7, k0 + 1, 7, X_NAVY); ws.addImage(wb.addImage({ base64: pb, extension: 'jpeg' }), { tl: { col: 6.17, row: k0 - 0.96 }, ext: { width: 78, height: 104 }, editAs: 'oneCell' }); }
     lab(k0 + 2, 1, 2, 'ROLL NO.:'); val(k0 + 2, 3, 3, r.roll); lab(k0 + 2, 4, 5, 'CLASS:'); val(k0 + 2, 6, 7, c.name);
     lab(k0 + 3, 1, 2, 'POSITION IN CLASS:'); val(k0 + 3, 3, 3, pos); lab(k0 + 3, 4, 5, 'FIRST POSITION HOLDER PERCENTAGE:'); val(k0 + 3, 6, 7, firstPct);
     lab(k0 + 4, 1, 2, 'NO. OF STUDENTS IN CLASS:'); val(k0 + 4, 3, 3, comp.stats.total); lab(k0 + 4, 4, 5, 'CLASS TEACHER:'); val(k0 + 4, 6, 7, c.teacher || '');
-    for (let k = 0; k < 5; k++) setH(k0 + k, IH);
+    for (let k = 0; k < 5; k++) setH(k0 + k, hasP && k < 2 ? 42 : IH);
     setH(k0 + 5, 8);
     // banner + header
     let rb = k0 + 6;
@@ -1249,7 +1325,7 @@ async function cardsXlsx(comp, list) {
     const rh = rb + 1;
     ['Sr. No.', 'Subjects', 'Total Marks', 'Obtaining Marks', 'Subject Percentage', 'Subject Result', 'Subject Grade'].forEach((t, i) => xPut(ws, rh, 1 + i, rh, 1 + i, t, { size: 13, bold: true, color: X_NAVY, box: true, boxColor: X_NAVY }));
     setH(rh, 42);
-    const fixed = [0, 1, 2, 3, 4, 5].reduce((a, k) => a + rowPts[r0 + k], 0) + 5 * IH + 8 + 30 + 42 + 28 + 36;
+    const fixed = [0, 1, 2, 3, 4, 5].reduce((a, k) => a + rowPts[r0 + k], 0) + 5 * IH + (hasP ? 24 : 0) + 8 + 30 + 42 + 28 + 36;
     let subjH;
     subjH = (cardH - fixed) / nS; if (subjH < 18) subjH = 18; if (subjH > 48) subjH = 48;
     const leftover = cardH - (fixed + subjH * nS);
@@ -1305,6 +1381,7 @@ function cardHTML(comp, r, firstPct, ov) {
   const sch = clampN(o.scheme, 1, 10, 1), spaceMode = o.hdr === 'space';
   const gap = clampN(o.space, 10, 100, 45) - 6; /* the page already has a 6 mm margin */
   const extra = spaceMode ? Math.min(20, Math.max(0, gap - NATIVE_HDR_MM)) : 0; /* give rows back the extra height the space takes */
+  const pu = phURL(r.st && r.st.id), phH = pu ? `<div class="pho"><img src="${pu}"></div>` : '';
   const titleTxt = esc((S.term + ' Examination - Session ' + S.session).toUpperCase());
   const L = S.leftLogo ? `<img src="${S.leftLogo}">` : '', R = S.rightLogo ? `<img src="${S.rightLogo}">` : '';
   const rows = comp.subs.map((s, j) => { const x = r.sj[j]; const bad = x.res === 'FAIL' || x.res === 'ABSENT';
@@ -1320,14 +1397,14 @@ function cardHTML(comp, r, firstPct, ov) {
       <div class="exm">${titleTxt}</div></div><div class="lg r">${R}</div></div>`;
   return `<div class="card cs${sch} sheetP"><div class="cdata" style="${extra ? 'height:' + (199.5 + extra) + 'mm' : ''}">
     ${headHTML}
-    <div class="info">
+    ${phH ? '<div class="iw">' : ''}<div class="info">
       <div class="lb">STUDENT'S NAME:</div><div class="sp3">${esc(r.st.name)}</div>
       <div class="lb">FATHER'S NAME:</div><div class="sp3">${esc(r.st.father)}</div>
       <div class="lb">ROLL NO.:</div><div>${r.roll}</div><div class="lb">CLASS:</div><div>${esc(c.name)}</div>
       <div class="lb">POSITION IN CLASS:</div><div>${esc(pos)}</div><div class="lb">FIRST POSITION HOLDER PERCENTAGE:</div><div>${esc(firstPct)}</div>
       <div class="lb">NO. OF STUDENTS IN CLASS:</div><div>${comp.stats.total}</div><div class="lb">CLASS TEACHER:</div><div>${esc(c.teacher)}</div>
     </div>
-    <div class="banner">Progress in Subjects</div>
+    ${phH ? phH + '</div>' : ''}<div class="banner">Progress in Subjects</div>
     <div class="tbl">
       <div class="tr h"><div>Sr. No.</div><div>Subjects</div><div>Total Marks</div><div>Obtaining Marks</div><div>Subject Percentage</div><div>Subject Result</div><div>Subject Grade</div></div>
       ${rows}
@@ -1544,11 +1621,11 @@ SCREENS.share = {
       let msg = '';
       if (o.type === 'pack') msg = importPack(o, $('#wset').checked);
       else if (o.type === 'marks') msg = importMarks(o);
-      else if (o.type === 'backup') { if (!canManage()) return $('#impres').textContent = 'Only the administrator or supervisor can restore a backup.'; if (!confirm('Replace ALL data on this phone with the backup?')) return; D = Object.assign(defaults(), o.data); save(); msg = 'Backup restored.'; }
+      else if (o.type === 'backup') { if (!canManage()) return $('#impres').textContent = 'Only the administrator or supervisor can restore a backup.'; if (!confirm('Replace ALL data on this phone with the backup?')) return; D = Object.assign(defaults(), o.data); save(); if (o.photos) phImport(o.photos); msg = 'Backup restored.'; }
       else msg = 'Unknown file.';
       $('#impres').textContent = msg; toast('Done'); e.target.value = ''; }; r.readAsText(f); };
     if (adm) {
-    $('#bk').onclick = () => { const d = new Date().toISOString().slice(0, 10); shareFile('result-backup-' + d + '.json', JSON.stringify({ type: 'backup', v: 1, data: D })); };
+    $('#bk').onclick = async () => { const d = new Date().toISOString().slice(0, 10); shareFile('result-backup-' + d + '.json', JSON.stringify({ type: 'backup', v: 1, data: D, photos: await phExport() })); };
     $('#rst').onclick = () => { if (confirm('Delete ALL classes, students and marks on this phone?') && confirm('Really delete everything?')) { D = defaults(); save(); go('home', {}, true); toast('All data deleted'); } };
     }
   }
@@ -1769,6 +1846,76 @@ document.getElementById('homeBtn').onclick = () => { ui.stack = []; go('home', {
   setTimeout(() => { if (!standalone()) draw(); }, 1800);
 })();
 if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+/* ================= PREMIUM UI: dock, greeting ================= */
+const TD = { marks: 'Enter or scan marks', statement: 'Class result sheet', cards: 'Print student cards', summary: 'School-wide analysis', students: 'Records & photos', classes: 'Subjects & teachers', awards: 'Award lists', tests: 'Test sheets', datesheet: 'Exam schedule', attendance: 'Attendance sheets', share: 'Share & backup', settings: 'School profile' };
+const greet = () => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'; };
+(function () { const n = document.createElement('nav'); n.id = 'dock';
+  n.innerHTML = [['home', 'Home'], ['marks', 'Marks'], ['cards', 'Cards'], ['students', 'Students'], ['settings', 'Settings']].map(d => `<button data-d="${d[0]}">${ic(d[0])}<span>${d[1]}</span></button>`).join('');
+  document.body.appendChild(n); n.onclick = e => { const b = e.target.closest('button'); if (b) { ui.stack = []; go(b.dataset.d); } }; })();
+function dockSync(name) { document.body.classList.toggle('in', !!ROLE); $$('#dock button').forEach(b => b.classList.toggle('on', b.dataset.d === name)); }
+Object.assign(ICONS, {
+  camera: '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>',
+  image: '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
+  crop: '<path d="M6.13 1L6 16a2 2 0 0 0 2 2h15"/><path d="M1 6.13L16 6a2 2 0 0 1 2 2v15"/>',
+  trash: '<polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>',
+  check: '<polyline points="20 6 9 17 4 12"/>',
+  rotate: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>' });
+
+/* ================= STUDENT PHOTOS (IndexedDB - images never enter the main database or the cloud JSON) ================= */
+const PH = new Map(); let _pdb = null;
+const phURL = id => (id && PH.has(id)) ? PH.get(id).url : '';
+function phOpen() { return _pdb || (_pdb = new Promise((res, rej) => { try { const q = indexedDB.open('rcs-photos', 1); q.onupgradeneeded = () => q.result.createObjectStore('p'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); } catch (e) { rej(e); } })); }
+async function phTx(mode, fn) { const db = await phOpen(); return new Promise((res, rej) => { const t = db.transaction('p', mode); fn(t.objectStore('p')); t.oncomplete = () => res(); t.onerror = () => rej(t.error); }); }
+function phSet(id, blob) { const o = PH.get(id); if (o) URL.revokeObjectURL(o.url); PH.set(id, { blob, url: URL.createObjectURL(blob) }); return phTx('readwrite', s => s.put(blob, id)).catch(() => toast('Photo could not be stored on this browser')); }
+function phDel(id) { const o = PH.get(id); if (o) URL.revokeObjectURL(o.url); PH.delete(id); phTx('readwrite', s => s.delete(id)).catch(() => {}); }
+async function phLoad() { try { const db = await phOpen(); await new Promise(res => { const c = db.transaction('p').objectStore('p').openCursor(); c.onsuccess = () => { const k = c.result; if (k) { PH.set(k.key, { blob: k.value, url: URL.createObjectURL(k.value) }); k.continue(); } else res(); }; c.onerror = () => res(); }); } catch (e) {} }
+const phB64 = id => PH.has(id) ? blobToB64(PH.get(id).blob) : Promise.resolve('');
+async function phExport() { const o = {}; for (const id of PH.keys()) o[id] = await phB64(id); return o; }
+function phImport(o) { Object.keys(o || {}).forEach(id => { try { const b = atob(o[id]), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); phSet(id, new Blob([u], { type: 'image/jpeg' })); } catch (e) {} }); }
+const initials = n => String(n || '?').trim().split(/\s+/).slice(0, 2).map(x => x[0]).join('').toUpperCase();
+const avHTML = s => phURL(s.id) ? `<img src="${phURL(s.id)}" alt="">` : `<span>${esc(initials(s.name))}</span><i>${ic('camera')}</i>`;
+async function loadImg(f) { try { return await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch (e) {} return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('This file is not a readable photo.')); i.src = URL.createObjectURL(f); }); }
+function photoStudio(st, done) {
+  const PW = 360, PT = 480; let img = null, rot = 0, z = 1, ox = 0, oy = 0;
+  const m = document.createElement('div'); m.className = 'pm';
+  m.innerHTML = `<div class="ps"><div class="pt"><div><b>${esc(st.name)}</b><small>Student photo - shown on the result card</small></div><button class="px" id="px" aria-label="Close">&times;</button></div>
+    <div class="pstage"><canvas id="pc" width="${PW}" height="${PT}"></canvas><div class="pg"></div><div class="pe" id="pe"></div></div>
+    <div class="pz" id="pz" style="display:none"><label>Zoom</label><input type="range" id="zr" min="1" max="4" step="0.01" value="1"><button class="btn alt small lo" id="rt" style="margin:0">${ic('rotate')} Rotate</button></div>
+    <div class="pb" id="pb"></div>
+    <input type="file" id="fcam" accept="image/*" capture="environment" hidden><input type="file" id="fup" accept="image/*" hidden></div>`;
+  document.body.appendChild(m); requestAnimationFrame(() => m.classList.add('on'));
+  const cv = $('#pc', m), g = cv.getContext('2d'), close = () => { m.classList.remove('on'); setTimeout(() => m.remove(), 260); };
+  const lim = () => { const w = rot % 2 ? img.height : img.width, h = rot % 2 ? img.width : img.height, s = Math.max(PW / w, PT / h) * z; return [Math.max(0, (w * s - PW) / 2), Math.max(0, (h * s - PT) / 2), s]; };
+  const draw = () => { g.fillStyle = '#fff'; g.fillRect(0, 0, PW, PT); if (!img) return; const [lx, ly, s] = lim(); ox = Math.min(lx, Math.max(-lx, ox)); oy = Math.min(ly, Math.max(-ly, oy));
+    g.save(); g.translate(PW / 2 + ox, PT / 2 + oy); g.rotate(rot * Math.PI / 2); g.scale(s, s); g.drawImage(img, -img.width / 2, -img.height / 2); g.restore(); };
+  const edit = () => { $('#pz', m).style.display = 'flex'; $('#zr', m).value = z; $('#pe', m).innerHTML = '';
+    $('#pb', m).innerHTML = `<button class="btn lo" id="bs">${ic('check')} Save photo</button><button class="btn alt lo" id="bx">Cancel</button>`;
+    $('#bx', m).onclick = home;
+    $('#bs', m).onclick = () => cv.toBlob(async b => { if (!b) return toast('Could not save the photo'); await phSet(st.id, b); toast('Photo saved'); if (done) done(); close(); }, 'image/jpeg', 0.86); };
+  function home() { img = null; $('#pz', m).style.display = 'none'; const has = PH.has(st.id);
+    $('#pe', m).innerHTML = has ? '' : `<span>${esc(initials(st.name))}</span><p>Add a clear, front-facing photo</p>`;
+    if (has) { const i = new Image(); i.onload = () => { img = i; rot = 0; z = 1; ox = oy = 0; draw(); }; i.src = phURL(st.id); } else draw();
+    $('#pb', m).innerHTML = `<button class="btn lo" id="bc">${ic('camera')} Take photo</button><button class="btn alt lo" id="bu">${ic('image')} ${has ? 'Replace from gallery' : 'Upload from gallery / computer'}</button>${has ? `<button class="btn alt lo" id="ba">${ic('crop')} Adjust &amp; crop</button><button class="btn red small lo" id="br">${ic('trash')} Remove photo</button>` : ''}`;
+    $('#bc', m).onclick = () => $('#fcam', m).click(); $('#bu', m).onclick = () => $('#fup', m).click();
+    if (has) { $('#ba', m).onclick = edit; $('#br', m).onclick = () => { if (confirm('Remove this student photo?')) { phDel(st.id); toast('Photo removed'); if (done) done(); close(); } }; } }
+  const pick = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { img = await loadImg(f); rot = 0; z = 1; ox = oy = 0; draw(); edit(); } catch (x) { toast(x.message || 'Could not open this photo'); } };
+  $('#fcam', m).onchange = pick; $('#fup', m).onchange = pick;
+  $('#zr', m).oninput = e => { z = +e.target.value; draw(); };
+  $('#rt', m).onclick = () => { rot = (rot + 1) % 4; ox = oy = 0; draw(); };
+  $('#px', m).onclick = close; m.onclick = e => { if (e.target === m) close(); };
+  const P = new Map(); let d0 = 1, z0 = 1; const editing = () => img && $('#pz', m).style.display !== 'none';
+  cv.onpointerdown = e => { if (!editing()) return; cv.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; z0 = z; } };
+  cv.onpointermove = e => { if (!P.has(e.pointerId)) return; const p = P.get(e.pointerId), k = PW / cv.getBoundingClientRect().width;
+    if (P.size === 1) { ox += (e.clientX - p[0]) * k; oy += (e.clientY - p[1]) * k; }
+    P.set(e.pointerId, [e.clientX, e.clientY]);
+    if (P.size === 2) { const [a, b] = [...P.values()]; z = Math.min(4, Math.max(1, z0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / d0)); $('#zr', m).value = z; }
+    draw(); };
+  cv.onpointerup = cv.onpointercancel = e => P.delete(e.pointerId);
+  cv.onwheel = e => { if (!editing()) return; e.preventDefault(); z = Math.min(4, Math.max(1, z - e.deltaY * 0.002)); $('#zr', m).value = z; draw(); };
+  home();
+}
+phLoad();
 initLogin();
 showLogin();
 initCloud();
