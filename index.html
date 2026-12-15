@@ -2,11 +2,11 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0c1a3d">
+<meta name="theme-color" content="#F4F7FD">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Result Cards"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Result Cards"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Result Cards</title>
 <style>
 :root{--navy:#1F3864;--blue:#2F5597;--bg:#F2F4F8;--line:#C9D1DE;--ok:#00803A;--bad:#C00000}
@@ -130,6 +130,54 @@ td.l{text-align:left}
 .card.cs10 .banner{color:#F1D58A;letter-spacing:.5mm}.card.cs10 .exm{color:#8A6516}.card.cs10 .tr.h>div{background:#EAF3EC}
 .card.cs3 .cdata,.card.cs5 .cdata,.card.cs10 .cdata{padding:5.5mm 7mm 0}
 .card.cs3 .sign,.card.cs5 .sign,.card.cs10 .sign{padding:0 12mm}
+/* ===== result card layout templates (structure and style, independent of the colour design) ===== */
+.card.sheetP.tp2 .info{border:0;grid-template-columns:22% 1fr 22% 1fr}
+.card.sheetP.tp2 .info>div{border:0;border-bottom:.2mm dotted var(--navy);background:none;min-height:8mm}
+.card.sheetP.tp2 .info>div.lb{background:none;font-size:9.5pt;color:#555;padding-left:0}
+.card.sheetP.tp2 .info>div:not(.lb){justify-content:flex-start;text-align:left}
+.card.sheetP.tp2 .idrow .pho{border:.3mm solid var(--navy);margin-left:3mm}
+.card.sheetP.tp2 .banner{background:none;color:var(--navy);text-align:left;border-bottom:.8mm solid var(--navy);padding:1mm 0;letter-spacing:.3mm}
+.card.sheetP.tp2 .tbl{border:0}
+.card.sheetP.tp2 .tr>div{border:0;border-bottom:.2mm solid #999;background:none}
+.card.sheetP.tp2 .tr:nth-child(even)>div{background:#F4F6FA}
+.card.sheetP.tp2 .tr.h>div{border-bottom:.6mm solid var(--navy);font-size:11pt;background:none}
+.card.sheetP.tp3 .info{border:0;gap:1.6mm}
+.card.sheetP.tp3 .info>div{border:.3mm solid var(--navy);border-radius:2.5mm;background:none}
+.card.sheetP.tp3 .info>div.lb{background:#EEF2F8;border-color:transparent}
+.card.sheetP.tp3 .idrow{gap:2mm}.card.sheetP.tp3 .idrow .pho{border:.3mm solid var(--navy);border-radius:3mm}
+.card.sheetP.tp3 .banner{border-radius:6mm}
+.card.sheetP.tp3 .tbl{border:.3mm solid var(--navy);border-radius:3mm;overflow:hidden}
+.card.sheetP.tp3 .tr>div{border-color:#C9D2E3}.card.sheetP.tp3 .tr>div:last-child{border-right:0}
+.card.sheetP.tp3 .tr.h>div{background:var(--navy);color:#fff;border-color:rgba(255,255,255,.35)}
+.card.sheetP.tp3 .tr.o>div{background:#EEF2F8}
+.card.sheetP.tp4,.card.sheetP.tp4 *{font-family:Georgia,'Times New Roman',serif}
+.card.sheetP.tp4 .info,.card.sheetP.tp4 .tbl{border:.8mm solid var(--navy)}
+.card.sheetP.tp4 .info>div.lb{background:#EDEDED;color:#000}
+.card.sheetP.tp4 .banner{background:none;color:var(--navy);border:solid var(--navy);border-width:1.2mm 0;border-style:double;letter-spacing:.8mm;text-transform:uppercase;font-size:13pt}
+.card.sheetP.tp4 .tr.h>div{background:#EDEDED;color:#000;text-transform:uppercase;font-size:10pt;border-bottom:1mm double var(--navy)}
+.card.sheetP.tp4 .tr.o:not(.rem)>div{border-top:.8mm solid var(--navy)}
+.card.sheetP.tp5 .info{border:0;border-top:.3mm solid var(--navy);border-bottom:.3mm solid var(--navy);grid-template-columns:20% 1fr 24% 1fr;margin-top:4mm}
+.card.sheetP.tp5 .info>div{border:0;background:none;justify-content:flex-start;text-align:left;font-weight:600;min-height:7.5mm}
+.card.sheetP.tp5 .info>div.lb{font-size:8.5pt;letter-spacing:.3mm;color:#6B7280;padding-left:0}
+.card.sheetP.tp5 .idrow .pho{border:0;margin-left:4mm;padding:0}
+.card.sheetP.tp5 .banner{background:none;color:var(--navy);text-align:left;font-size:12pt;letter-spacing:1mm;text-transform:uppercase;border-bottom:.3mm solid var(--navy);padding:1mm 0}
+.card.sheetP.tp5 .tbl{border:0}
+.card.sheetP.tp5 .tr>div{border:0;border-bottom:.15mm solid #CBD0D8;background:none;font-weight:600;font-size:11pt}
+.card.sheetP.tp5 .tr.h>div{font-size:9pt;letter-spacing:.2mm;text-transform:uppercase;border-bottom:.4mm solid var(--navy);color:#444}
+.card.sheetP.tp5 .tr:not(.h):not(.o)>div:nth-child(2){justify-content:flex-start;text-align:left;padding-left:2mm}
+.card.sheetP.tp6 .info{border:0;border-left:1.8mm solid var(--navy)}
+.card.sheetP.tp6 .info>div{border:0;border-bottom:.2mm solid #C9D0DC;background:#F7F9FC}
+.card.sheetP.tp6 .info>div.lb{background:none;color:var(--navy);font-size:9.5pt}
+.card.sheetP.tp6 .idrow .pho{border:.3mm solid var(--navy);margin-left:2mm}
+.card.sheetP.tp6 .banner{text-align:left;padding:2mm 4mm;border-radius:0 6mm 0 0}
+.card.sheetP.tp6 .tbl{border:0}
+.card.sheetP.tp6 .tr>div{border:0;border-bottom:.2mm solid #D5DAE3;border-right:.2mm solid #E3E7EE;background:none}
+.card.sheetP.tp6 .tr.h>div{background:#E9EDF4;color:#000;font-size:11pt}
+.card.sheetP.tp6 .tr:not(.h):not(.o)>div:nth-child(2){justify-content:flex-start;text-align:left;padding-left:2mm}
+.card.sheetP.tp6 .tr.o>div{background:var(--navy);color:#fff}.card.sheetP.tp6 .tr.o .fail,.card.sheetP.tp6 .tr.o .pass{color:#fff}
+/* class result statement: student data at 12 pt */
+.stm tbody td,.stm table.hld td{font-size:12pt}
+.stm tbody td{padding:.8mm 1mm}.stm tbody td.l,.stm table.hld td.l{white-space:nowrap}
 /* install banner */
 #instBar{position:fixed;left:8px;right:8px;bottom:max(8px,env(safe-area-inset-bottom));z-index:150;background:#fff;color:#111;border-radius:14px;box-shadow:0 6px 28px rgba(0,0,0,.45);padding:12px 14px;display:none;font-size:13.5px;line-height:1.4}
 #instBar b{color:var(--navy);font-size:15px}#instBar .ib{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
@@ -198,155 +246,131 @@ td.l{text-align:left}
 #login .dev b{color:#7CF0C7}
 
 
-/* ================= MODERN LOOK (screen only) ================= */
-@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes popIn{from{opacity:0;transform:scale(.86) translateY(12px)}to{opacity:1;transform:none}}
-@keyframes sheen{0%{transform:translateX(-160%) skewX(-20deg)}55%,100%{transform:translateX(320%) skewX(-20deg)}}
+.idrow{display:flex;align-items:stretch;margin-top:3mm}.idrow .info{flex:1;min-width:0;margin-top:0}
+.idrow .pho{flex:0 0 33mm;border:.3mm solid var(--navy);border-left:0;background:#fff;padding:.8mm;box-sizing:border-box}
+.idrow .pho img{width:100%;height:100%;object-fit:cover;display:block}
+@media print{.mdl{display:none!important}}
+/* ================= PREMIUM LOOK (screen only) ================= */
+:root{--ink:#0B1B3F;--sap:#2347C5;--sap2:#4A74F5;--mint:#12B8A2;--gold:#E2A93B;--ring:rgba(11,27,63,.09);--glass:rgba(255,255,255,.74);--ui:"Inter","SF Pro Text","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
 @keyframes pulseDot{0%{box-shadow:0 0 0 0 currentColor}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
 @keyframes blinkDot{0%,100%{opacity:1}50%{opacity:.25}}
-@keyframes blinkAmber{0%,100%{box-shadow:0 0 0 0 rgba(224,168,0,0)}50%{box-shadow:0 0 0 6px rgba(224,168,0,.38)}}
-@keyframes blinkRed{0%,100%{box-shadow:0 0 0 0 rgba(192,0,0,0)}50%{box-shadow:0 0 0 7px rgba(192,0,0,.4)}}
-@keyframes barmove{from{background-position:0 0}to{background-position:200% 0}}
-@keyframes glowBtn{0%,100%{box-shadow:0 8px 20px rgba(0,168,107,.35)}50%{box-shadow:0 8px 32px rgba(11,191,149,.8)}}
-@keyframes glowEmb{0%,100%{filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}50%{filter:drop-shadow(0 0 18px rgba(124,240,199,.85))}}
-@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-10px)}}
+@keyframes blinkAmber{0%,100%{box-shadow:0 0 0 0 rgba(224,168,0,0)}50%{box-shadow:0 0 0 6px rgba(224,168,0,.3)}}
+@keyframes blinkRed{0%,100%{box-shadow:0 0 0 0 rgba(192,0,0,0)}50%{box-shadow:0 0 0 7px rgba(192,0,0,.3)}}
+@keyframes ringDraw{from{stroke-dasharray:0 100}}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes sheetUp{from{transform:translateY(40px);opacity:0}}
 @media screen{
- body{background:linear-gradient(180deg,#E9EEF8 0%,#F5F7FB 38%,#F2F4F8 100%) fixed}
- header#top{background:linear-gradient(100deg,#122650,#1F3864 45%,#2F5597);box-shadow:0 4px 16px rgba(10,25,60,.38);overflow:hidden}
- header#top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,#7CF0C7,#0bbf95,#ffb454,#7CF0C7,transparent);background-size:200% 100%;animation:barmove 5s linear infinite}
- header#top button{display:flex;align-items:center;justify-content:center;width:42px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.14);transition:transform .12s,background .12s;padding:0}
- header#top button:active{transform:scale(.9);background:rgba(255,255,255,.32)}
- header#top button svg{width:22px;height:22px}
- header#top #title{letter-spacing:.4px;font-size:17px}
+ body,header#top,main#app,#login,#toast,.mdl,#instBar{font-family:var(--ui)}
+ body{background:radial-gradient(60% 40% at 90% 0%,rgba(74,116,245,.16),transparent 70%),radial-gradient(50% 35% at 0% 30%,rgba(18,184,162,.13),transparent 70%),#EEF2FA fixed;color:var(--ink)}
  .sv{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em;flex:0 0 auto}
- main#app>*{animation:fadeUp .4s ease both}
- main#app>*:nth-child(2){animation-delay:.05s}main#app>*:nth-child(3){animation-delay:.1s}main#app>*:nth-child(4){animation-delay:.15s}main#app>*:nth-child(n+5){animation-delay:.2s}
- .card-box{border:1px solid #DCE3EF;border-radius:16px;box-shadow:0 6px 18px rgba(31,56,100,.09);padding:14px}
- .card-box h3{display:flex;align-items:center;gap:8px;font-size:15.5px}
- .card-box h3::before{content:'';width:4px;height:16px;border-radius:3px;background:linear-gradient(180deg,#2F5597,#0bbf95);flex:0 0 auto}
- label{letter-spacing:.2px}
- input,select,textarea{border:1.5px solid #B7C2D6;border-radius:11px;transition:border-color .15s,box-shadow .15s}
- input:focus,select:focus,textarea:focus{outline:none;border-color:#2F5597;box-shadow:0 0 0 3px rgba(47,85,151,.22)}
- button.btn{position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(135deg,#1F3864,#2F5597);box-shadow:0 6px 14px rgba(31,56,100,.28);transition:transform .12s,box-shadow .12s;letter-spacing:.2px}
- button.btn:active{transform:scale(.97)}
- button.btn:not(.alt):not(.red)::after{content:'';position:absolute;top:0;bottom:0;left:0;width:34%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);animation:sheen 6s infinite}
- button.btn.alt{background:#fff;box-shadow:none;border:1.5px solid var(--navy)}
- button.btn.red{background:linear-gradient(135deg,#B00000,#E03131);box-shadow:0 6px 14px rgba(192,0,0,.28)}
+ /* header */
+ header#top{background:rgba(255,255,255,.74);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);color:var(--ink);border-bottom:1px solid var(--ring);padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));gap:8px}
+ header#top button{display:flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border-radius:14px;background:#fff;color:var(--ink);border:1px solid var(--ring);box-shadow:0 1px 2px rgba(11,27,63,.06);transition:transform .15s,background .15s}
+ header#top button:active{transform:scale(.92)}header#top button svg{width:21px;height:21px}
+ header#top #title{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink)}
+ main#app{max-width:1040px;padding:16px;padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+ /* surfaces */
+ .card-box{background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.95);border-radius:22px;padding:18px;box-shadow:0 1px 0 #fff inset,0 12px 32px -18px rgba(11,27,63,.3),0 0 0 1px var(--ring)}
+ .card-box h3{font-family:var(--serif);font-size:18px;color:var(--ink);margin:0 0 10px}
+ .card-box .card-box{box-shadow:none;background:rgba(238,242,250,.7)}
+ label{font-size:12.5px;font-weight:600;color:#4A5878;margin:12px 0 5px}
+ input,select,textarea{border:1px solid #D3DBEE;border-radius:14px;padding:11px 13px;background:rgba(255,255,255,.92);color:var(--ink);transition:border-color .15s,box-shadow .15s}
+ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sap2);box-shadow:0 0 0 4px rgba(74,116,245,.18)}
+ input[type=checkbox]{accent-color:var(--sap)}
+ button:focus-visible,.tile:focus-visible,.avb:focus-visible{outline:3px solid rgba(74,116,245,.45);outline-offset:2px}
+ button.btn{border-radius:14px;padding:12px 18px;background:linear-gradient(135deg,var(--sap2),var(--sap) 60%,#1A339A);box-shadow:0 10px 20px -10px rgba(35,71,197,.8);transition:transform .15s,box-shadow .15s,filter .15s}
+ button.btn:hover{filter:brightness(1.07)}button.btn:active{transform:scale(.97)}
+ button.btn.alt{background:rgba(255,255,255,.9);color:var(--sap);border:1px solid #C9D5F2;box-shadow:none}
+ button.btn.red{background:linear-gradient(135deg,#E5484D,#B91C2B);box-shadow:0 10px 20px -10px rgba(185,28,43,.7)}
  button.btn.lo{display:flex;align-items:center;justify-content:center;gap:8px}
- .pill{background:linear-gradient(135deg,#E8EEF8,#D8E4F7)}
- table.t th{background:linear-gradient(180deg,#EEF3FB,#DFE9F8)}
- table.t tbody tr:hover td,table.t tr:hover td{background:#F6F9FE}
- .stu{border-radius:10px;padding:7px 4px;transition:background .15s}.stu:hover{background:#F6F9FE}
- #toast{background:linear-gradient(135deg,#1F3864,#2F5597);border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.38);transform:translate(-50%,16px);transition:opacity .25s,transform .25s}
+ .pill{background:#E4ECFF;color:var(--sap);border-radius:999px;padding:3px 10px}
+ .muted{color:#66738F;line-height:1.5}
+ table.t th{background:#E9EFFC;color:var(--ink)}table.t th,table.t td{border-color:#DCE3F2}
+ table.t tr:hover td{background:#F5F8FF}
+ .stu{gap:10px;padding:9px 6px;border-radius:14px;border-bottom:1px solid #E6EBF6;transition:background .15s}.stu:hover{background:rgba(74,116,245,.06)}
+ .stu .no{width:24px;font-variant-numeric:tabular-nums;color:#7B88A6}.stu .nm{font-weight:600}.stu .nm small{font-weight:400}
+ .stu input{border-radius:12px}.stu button.a{border-radius:12px;border:1px solid #C9D5F2}
+ #toast{background:var(--ink);border-radius:16px;box-shadow:0 14px 30px -10px rgba(11,27,63,.6);transform:translate(-50%,16px);transition:opacity .25s,transform .25s;font-weight:600}
  #toast.show{transform:translate(-50%,0)}
- /* home */
- .hero2{position:relative;overflow:hidden;border-radius:22px;padding:18px 16px 14px;color:#fff;background:linear-gradient(135deg,#122650,#2F5597 58%,#0E8A7D);box-shadow:0 12px 26px rgba(31,56,100,.38);margin-bottom:14px}
- .hero2::before{content:'';position:absolute;width:190px;height:190px;border-radius:50%;right:-60px;top:-70px;background:rgba(255,255,255,.1);animation:drift 9s ease-in-out infinite}
- .hero2::after{content:'';position:absolute;width:120px;height:120px;border-radius:50%;left:-40px;bottom:-60px;background:rgba(124,240,199,.14);animation:drift 11s ease-in-out infinite reverse}
- .hero2>*{position:relative;z-index:1}
- .hname{font-size:20px;font-weight:900;letter-spacing:.3px;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,.3)}
- .hsub{font-size:13px;color:#CFE4FF;margin-top:3px}
- .hchips{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
- .hchips span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:20px;padding:4px 10px;font-size:12px;font-weight:bold}
- .hstat{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;font-size:12px;color:#E4EEFF}
+ /* dashboard */
+ .hero2{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:14px 18px;align-items:center;border-radius:30px;padding:24px 22px;color:#fff;margin-bottom:6px;background:radial-gradient(110% 140% at 100% 0%,rgba(18,184,162,.6),transparent 55%),radial-gradient(90% 120% at 0% 100%,rgba(74,116,245,.6),transparent 60%),linear-gradient(135deg,#0B1B3F,#15307E);box-shadow:0 28px 50px -22px rgba(11,27,63,.7)}
+ .hero2>*{position:relative}.hero2 .hgreet{font-size:13px;font-weight:600;color:#BFD0FF}
+ .hname{font-family:var(--serif);font-size:clamp(23px,4.6vw,34px);font-weight:700;line-height:1.15;margin-top:4px;text-shadow:none}
+ .hsub{font-size:14px;color:#CFE0FF;margin-top:6px}
+ .ring{position:relative;width:104px;height:104px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+ .ring circle{fill:none;stroke-width:7;stroke-linecap:round}.ring .rt{stroke:rgba(255,255,255,.16)}
+ .ring .rv{stroke:#7CF0C7;stroke-dasharray:var(--v) 100;animation:ringDraw 1.2s .2s cubic-bezier(.2,.8,.2,1) both}
+ .ring .rn{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+ .ring .rn b{font-family:var(--serif);font-size:26px}.ring .rn small{font-size:11px;color:#BFD0FF}
+ .hchips,.hstat{grid-column:1/-1}
+ .hchips{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+ .hchips span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+ .hstat{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0;font-size:12.5px;color:#D6E3FF}
  #syncst{display:inline-flex;align-items:center;gap:7px}
  #syncst::before{content:'';width:9px;height:9px;border-radius:50%;background:#9AA7BD;color:#9AA7BD;flex:0 0 auto}
- #syncst[data-st=ok]::before{background:#37E39B;color:#37E39B;animation:pulseDot 2.2s infinite}
+ #syncst[data-st=ok]::before{background:#37E39B;color:#37E39B;animation:pulseDot 2.4s infinite}
  #syncst[data-st=syncing]::before,#syncst[data-st=idle]::before{background:#FFC107;color:#FFC107;animation:pulseDot 1s infinite}
  #syncst[data-st=offline]::before{background:#FFB454;color:#FFB454;animation:blinkDot 1.4s infinite}
  #syncst[data-st=error]::before{background:#FF6B6B;color:#FF6B6B;animation:blinkDot .9s infinite}
- .lchip{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:4px 10px;font-weight:bold;font-size:12px;background:rgba(55,227,155,.2);border:1px solid rgba(55,227,155,.55);color:#C8FFE6}
- .lchip.warn{background:rgba(255,193,7,.22);border-color:#FFC107;color:#FFE9A3;animation:blinkAmber 1.6s infinite}
- .lchip.bad{background:rgba(255,80,80,.25);border-color:#FF6B6B;color:#FFD6D6;animation:blinkRed 1.2s infinite}
- .lbox{display:flex;gap:10px;align-items:center;border-radius:16px;padding:12px 14px;margin-bottom:12px;font-size:14px;line-height:1.4;background:#fff}
- .lbox .sv{width:26px;height:26px}
- .lbox.warn{border:2px solid #E0A800;color:#7A5B00;animation:blinkAmber 1.6s infinite}
- .lbox.bad{border:2px solid #C00000;color:#C00000;animation:blinkRed 1.2s infinite}
- .tiles{gap:12px}
- .tile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 8px 14px;border-radius:20px;border:1px solid #DCE3EF;box-shadow:0 8px 20px rgba(31,56,100,.1);background:#fff;font-size:13.5px;line-height:1.2;transition:transform .15s,box-shadow .15s;animation:popIn .45s ease both;cursor:pointer}
- .tile:active{transform:scale(.95);box-shadow:0 3px 8px rgba(31,56,100,.12)}
- .tile .ic{position:relative;overflow:hidden;width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 10px 18px -6px var(--c1)}
- .tile .ic .sv{width:28px;height:28px;color:#fff}
- .tile .ic::after{content:'';position:absolute;top:-25%;bottom:-25%;left:0;width:38%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:sheen 5.5s infinite;animation-delay:inherit}
- .tile .tl{color:var(--navy);font-weight:bold}
- /* login extras */
- #login .emblem{animation:glowEmb 3.2s ease-in-out infinite}
- #login .go{animation:glowBtn 2.4s ease-in-out infinite}
- #login .chips span{backdrop-filter:blur(3px)}
+ .lchip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 11px;font-weight:600;font-size:12px;background:rgba(55,227,155,.18);border:1px solid rgba(55,227,155,.5);color:#C8FFE6}
+ .lchip.warn{background:rgba(226,169,59,.25);border-color:var(--gold);color:#FFE9A3}.lchip.bad{background:rgba(255,80,80,.25);border-color:#FF6B6B;color:#FFD6D6;animation:blinkRed 1.4s infinite}
+ .lbox{display:flex;gap:12px;align-items:center;border-radius:18px;padding:13px 15px;margin-bottom:14px;font-size:14px;line-height:1.4;background:#fff}.lbox .sv{width:24px;height:24px}
+ .lbox.warn{border:1.5px solid var(--gold);color:#7A5B00}.lbox.bad{border:1.5px solid #C00000;color:#C00000;animation:blinkRed 1.6s infinite}
+ .sec{font-size:13.5px;font-weight:700;color:#55638A;margin:24px 4px 10px}
+ .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ @media(min-width:720px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+ .tile{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:16px;border-radius:24px;text-align:left;cursor:pointer;background:var(--glass);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.95);box-shadow:0 1px 0 #fff inset,0 12px 28px -18px rgba(11,27,63,.4),0 0 0 1px var(--ring);transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}
+ .tile:hover{transform:translateY(-4px);box-shadow:0 1px 0 #fff inset,0 22px 36px -20px rgba(11,27,63,.5),0 0 0 1px var(--ring)}.tile:active{transform:scale(.97)}
+ .tile .ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 10px 18px -8px var(--c1)}.tile .ic .sv{width:23px;height:23px}
+ .tile .tl{font-weight:700;font-size:15px;color:var(--ink);line-height:1.2}.tile .td{font-size:12px;font-weight:500;color:#6B7896;margin-top:3px}
+ /* avatars + photo tools */
+ .av{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:14px;overflow:hidden;flex:0 0 auto;background:linear-gradient(135deg,#DCE6FF,#C9F3EC);color:var(--sap);font-weight:700;font-size:15px}
+ .av img{width:100%;height:100%;object-fit:cover;display:block}.av.sm{width:34px;height:34px;border-radius:11px;font-size:12px}
+ .avb{position:relative;border:0;background:none;padding:0;margin:0;cursor:pointer;flex:0 0 auto}
+ .avb i{position:absolute;right:-5px;bottom:-5px;width:20px;height:20px;border-radius:50%;background:var(--sap);color:#fff;display:grid;place-items:center;border:2px solid #fff}.avb i .sv{width:10px;height:10px}
+ .mdl{position:fixed;inset:0;z-index:200;background:rgba(8,16,40,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:flex-end;justify-content:center;animation:fadeIn .2s}
+ .sheetm{width:100%;max-width:440px;max-height:94vh;overflow:auto;background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-radius:28px 28px 0 0;padding:10px 20px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(8,16,40,.35);animation:sheetUp .3s cubic-bezier(.2,.8,.2,1)}
+ @media(min-width:640px){.mdl{align-items:center}.sheetm{border-radius:28px}}
+ .grab{width:40px;height:4px;border-radius:4px;background:#C8D2E6;margin:0 auto 12px}.sheetm h3{font-family:var(--serif);font-size:20px;margin:0 0 4px}
+ .pprev{display:flex;gap:16px;align-items:center;margin:12px 0 4px}
+ .pbox{width:92px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:2px solid var(--ink);background:linear-gradient(135deg,#DCE6FF,#C9F3EC);display:grid;place-items:center;color:var(--sap);font:700 26px var(--serif);flex:0 0 auto}
+ .pbox img{width:100%;height:100%;object-fit:cover;display:block}
+ .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+ .pbtn{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;border-radius:18px;border:1px solid #C9D5F2;background:#fff;color:var(--sap);font:600 13.5px var(--ui);cursor:pointer;transition:transform .15s,background .15s}
+ .pbtn:hover{background:#F2F6FF}.pbtn:active{transform:scale(.96)}.pbtn .sv{width:24px;height:24px}.pbtn.dng{color:#B91C2B;border-color:#F3C4C8}
+ .cw{position:relative;width:max-content;margin:12px auto;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--ring),0 16px 32px -16px rgba(11,27,63,.6)}
+ .cw canvas{display:block;touch-action:none;cursor:grab;background:#fff}
+ .cw::after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85);background:linear-gradient(90deg,transparent calc(33.3% - .5px),rgba(255,255,255,.5) 0 calc(33.3% + .5px),transparent 0 calc(66.6% - .5px),rgba(255,255,255,.5) 0 calc(66.6% + .5px),transparent 0),linear-gradient(transparent calc(33.3% - .5px),rgba(255,255,255,.5) 0 calc(33.3% + .5px),transparent 0 calc(66.6% - .5px),rgba(255,255,255,.5) 0 calc(66.6% + .5px),transparent 0)}
+ .zr{display:flex;align-items:center;gap:10px;margin:6px 0}.zr input{padding:0;border:0;box-shadow:none;accent-color:var(--sap);background:none}
+ .zr button{width:38px;height:38px;border-radius:12px;border:1px solid #C9D5F2;background:#fff;color:var(--sap);font-size:20px;font-weight:700;flex:0 0 auto}
+ .acts{display:flex;gap:10px;margin-top:12px}.acts .btn{flex:1;margin:0}
+ /* login */
+ #login{background:radial-gradient(70% 50% at 85% 0%,rgba(18,184,162,.5),transparent 60%),radial-gradient(70% 60% at 0% 100%,rgba(74,116,245,.55),transparent 60%),linear-gradient(160deg,#08142F,#0F2663 55%,#15307E);animation:none}
+ #login .emblem{filter:drop-shadow(0 12px 22px rgba(0,0,0,.45));animation:none}
+ #login h1{font-family:var(--serif);font-size:40px;letter-spacing:.3px;font-weight:700;text-shadow:none}
+ #login .sub{text-transform:none;letter-spacing:.3px;font-size:14.5px;color:#BFD0FF}
+ #login .purpose{color:#D6E3FF;font-size:14.5px}
+ #login .chips span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);font-weight:600;font-size:12.5px}
+ #login form{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:28px;padding:22px;box-shadow:0 30px 70px -20px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.3) inset;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+ #login form h2{font-family:var(--serif);font-size:22px;text-align:left}
+ #login label{color:#D6E3FF}#login input{border-radius:14px;padding:13px}
+ #login .go{font-size:16px;font-weight:700;letter-spacing:.3px;border-radius:14px;background:linear-gradient(135deg,#12B8A2,#2F6BF0);box-shadow:0 14px 28px -12px rgba(18,184,162,.8);animation:none;transition:transform .15s,filter .15s}
+ #login .go:hover{filter:brightness(1.08)}#login .go:active{transform:scale(.97)}
+ #login .dev{font-size:13px;letter-spacing:.3px;font-weight:600;color:#BFD0FF;text-shadow:none}#login .dev b{color:#7CF0C7}
+ #instBar{border-radius:22px;box-shadow:0 20px 50px -12px rgba(11,27,63,.5)}
+ #instBar .go{background:linear-gradient(135deg,#12B8A2,#2F6BF0)}#instBar .no{background:#E4ECFF;color:var(--sap)}#instBar a.apk{background:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
-/* ===== student photo on card (print + screen) ===== */
-.card .iw{display:flex;align-items:flex-start}.card .iw .info{flex:1;min-width:0}
-.card .pho{flex:0 0 30mm;width:30mm;height:40mm;margin:3mm 0 0 2.5mm;border:.4mm solid var(--navy);overflow:hidden;background:#fff}
-.card .pho img{display:block;width:100%;height:100%;object-fit:cover}
-/* ===== PREMIUM LOOK v2 (screen only) ===== */
 @media screen{
-:root{--ink:#0c1a3d;--br:#2b4fc4;--br2:#6a5cff;--tl:#10b8a6;--gd:#f4b942;--mu:#6a7596;--bd:rgba(30,50,110,.12);--sh:0 12px 32px -14px rgba(20,35,90,.32);--fd:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-html,body{font-family:Inter,"SF Pro Text",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-body{background:radial-gradient(900px 520px at 6% -6%,rgba(106,92,255,.17),transparent 60%),radial-gradient(800px 480px at 100% 0,rgba(16,184,166,.15),transparent 55%),#f3f5fb fixed}
-header#top{background:rgba(255,255,255,.74);color:var(--ink);backdrop-filter:blur(18px) saturate(1.7);-webkit-backdrop-filter:blur(18px) saturate(1.7);border-bottom:1px solid var(--bd);box-shadow:0 1px 0 rgba(255,255,255,.7) inset}
-header#top::after{display:none}
-header#top button{background:#fff;color:var(--ink);border:1px solid var(--bd);box-shadow:0 3px 10px -4px rgba(20,35,90,.25)}
-header#top #title{font-family:var(--fd);font-size:19px;font-weight:700;letter-spacing:0}
-main#app{max-width:1100px;padding:16px 14px calc(112px + env(safe-area-inset-bottom))}
-.card-box{background:rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:var(--sh);padding:18px;transition:box-shadow .2s,transform .2s}
-.card-box h3{font-family:var(--fd);font-size:17px;color:var(--ink)}
-.card-box h3::before{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--br),var(--tl))}
-label{color:var(--mu);font-size:11.5px;text-transform:uppercase;letter-spacing:.6px}
-input,select,textarea{background:#fff;border:1.5px solid #dbe1f1;border-radius:14px;padding:12px 13px;color:var(--ink)}
-input:focus,select:focus,textarea:focus{border-color:var(--br);box-shadow:0 0 0 4px rgba(43,79,196,.14)}
-select{appearance:none;-webkit-appearance:none;padding-right:36px;background:#fff url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%236a7596%22 stroke-width=%223%22><polyline points=%226 9 12 15 18 9%22/></svg>') no-repeat right 13px center/14px}
-button.btn{border-radius:14px;background:linear-gradient(135deg,#1b2f6b,var(--br) 62%,var(--br2));box-shadow:0 10px 20px -10px rgba(43,79,196,.8);padding:13px 18px}
-button.btn.alt{background:rgba(255,255,255,.9);color:var(--br);border:1.5px solid rgba(43,79,196,.3);box-shadow:none}
-button.btn.red{background:linear-gradient(135deg,#c0192f,#ef4d5f);box-shadow:0 10px 20px -10px rgba(220,40,60,.8)}
-@media(hover:hover){button.btn:hover{transform:translateY(-1px)}.card-box:hover{box-shadow:0 16px 38px -14px rgba(20,35,90,.4)}}
-.pill{background:linear-gradient(135deg,#e9eeff,#dfe6fb);color:var(--br)}
-table.t{border-radius:14px;overflow:hidden;border-collapse:separate;border-spacing:0}
-table.t th{background:linear-gradient(180deg,#f1f4fd,#e3e9fa);color:var(--ink);border-color:#dbe1f1}table.t td{border-color:#e6eaf6}
-.stu{border-bottom:1px solid #e8ecf8;gap:10px}.stu input{border-radius:12px}
-.stu button.a{border-radius:12px;border-color:#dbe1f1}
-#toast{bottom:104px;background:rgba(12,26,61,.92);backdrop-filter:blur(10px);border-radius:18px}
-.hero2{border-radius:28px;padding:22px 20px 18px;background:radial-gradient(420px 220px at 90% -10%,rgba(244,185,66,.35),transparent 60%),linear-gradient(135deg,#0c1a3d,#23399a 58%,#0e9f93);box-shadow:0 24px 48px -22px rgba(20,40,120,.75)}
-.hgreet{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#f8dd9a;margin-bottom:6px}
-.hname{font-family:var(--fd);font-size:25px;font-weight:700}
-.hchips span,.lchip{backdrop-filter:blur(8px)}
-.tiles{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-.tile{align-items:flex-start;text-align:left;gap:12px;padding:16px;border-radius:24px;background:rgba(255,255,255,.8);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.95);box-shadow:var(--sh)}
-@media(hover:hover){.tile:hover{transform:translateY(-4px);box-shadow:0 22px 40px -16px rgba(20,35,90,.45)}}
-.tile .ic{width:48px;height:48px;border-radius:16px}.tile .ic .sv{width:24px;height:24px}
-.tile .tl{font-size:15px;color:var(--ink)}.tile .td{font-size:11.5px;font-weight:500;color:var(--mu);margin-top:-8px;line-height:1.3}
-/* dock navigation */
-#dock{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));z-index:40;display:none;gap:2px;padding:6px;border-radius:26px;background:rgba(255,255,255,.8);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.95);box-shadow:0 18px 44px -12px rgba(15,30,90,.5)}
-body.in #dock{display:flex}
-#dock button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 14px;border-radius:20px;font:700 10.5px/1 inherit;color:var(--mu);transition:all .2s;min-width:62px}
-#dock button.on{background:linear-gradient(135deg,#1b2f6b,var(--br));color:#fff;box-shadow:0 8px 16px -8px rgba(43,79,196,.9)}
-#dock .sv{width:21px;height:21px}
-#instBar{bottom:100px}
-@media(min-width:1000px){#dock{left:18px;top:86px;bottom:auto;transform:none;flex-direction:column;width:88px}main#app{padding-left:122px;max-width:1240px}#toast{bottom:28px}#instBar{left:auto;right:16px;width:380px;bottom:16px}}
-/* login */
-#login{background:radial-gradient(700px 400px at 85% 8%,rgba(244,185,66,.28),transparent 60%),radial-gradient(600px 420px at 0 100%,rgba(16,184,166,.35),transparent 60%),linear-gradient(140deg,#060d28,#13265f 48%,#2b4fc4)}
-#login h1{font-family:var(--fd);letter-spacing:.16em;font-weight:700}
-#login form{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.3);border-radius:30px;padding:26px 22px;backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5)}
-#login input{background:rgba(255,255,255,.96);border-radius:14px}
-#login label{color:#cfdcff}
-#login .go{background:linear-gradient(135deg,#f7cf6a,#f08a3c);color:#2b1a00;animation:none;box-shadow:0 14px 28px -10px rgba(244,160,60,.8)}
-/* student avatars + photo studio */
-.av{position:relative;flex:0 0 auto;width:46px;height:46px;border-radius:15px;border:0;padding:0;overflow:hidden;background:linear-gradient(135deg,var(--br),var(--br2));color:#fff;font-weight:800;font-size:15px;box-shadow:0 8px 16px -8px rgba(43,79,196,.8)}
-.av img{width:100%;height:100%;object-fit:cover;display:block}
-.av i{position:absolute;right:0;bottom:0;width:19px;height:19px;border-radius:9px 0 0 0;background:rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center}.av i .sv{width:11px;height:11px}
-.pm{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center;background:rgba(8,16,44,.55);backdrop-filter:blur(6px);opacity:0;transition:opacity .25s}.pm.on{opacity:1}
-.ps{width:100%;max-width:440px;max-height:96vh;overflow:auto;background:rgba(255,255,255,.95);border-radius:30px 30px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom));transform:translateY(46px);transition:transform .32s cubic-bezier(.2,.8,.2,1);box-shadow:0 -24px 60px rgba(8,16,44,.4)}
-.pm.on .ps{transform:none}
-@media(min-width:600px){.pm{align-items:center}.ps{border-radius:30px}}
-.pt{display:flex;justify-content:space-between;align-items:center}.pt b{font-family:var(--fd);font-size:18px}.pt small{display:block;color:var(--mu);font-size:12px}
-.px{border:0;background:#eef1fa;width:38px;height:38px;border-radius:50%;font-size:24px;color:var(--ink)}
-.pstage{position:relative;width:min(270px,70vw);aspect-ratio:3/4;margin:16px auto;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -14px rgba(15,30,90,.6);background:#e9edf8}
-.pstage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
-.pg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:100% 33.333%,33.333% 100%;border-radius:22px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.8)}
-.pe{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#dfe6fb,#efe9ff);color:var(--br);font-size:60px;font-weight:800}.pe p{margin:0;font-size:12px;font-weight:600;color:var(--mu)}.pe:empty{display:none}
-.pz{display:flex;align-items:center;gap:10px}.pz label{margin:0}.pz input{padding:0;border:0;box-shadow:none;accent-color:var(--br)}
-.pb{display:flex;flex-direction:column;gap:6px;margin-top:12px}.pb .btn{width:100%;margin:0}
+ @keyframes barGrow{from{width:0}}
+ .prog h3{display:flex;justify-content:space-between;align-items:center;gap:8px}
+ .prow{display:grid;grid-template-columns:minmax(70px,27%) 1fr auto;gap:12px;align-items:center;padding:8px 0;font-size:13.5px;border-bottom:1px solid #EAEFF8}.prow:last-child{border-bottom:0}
+ .prow>b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.prow small{color:#66738F;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px}
+ .pbar{height:9px;border-radius:9px;background:#E3E9F6;overflow:hidden}.pbar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--mint),var(--sap2));animation:barGrow 1s .1s cubic-bezier(.2,.8,.2,1) both}
+ .prow.all{padding-bottom:12px;border-bottom:1px solid #DCE3F2}.prow.all .pbar{height:12px}
+ #reg .sheetm{max-width:480px}#reg .rerr{color:#B91C2B;font-size:13px;font-weight:600;min-height:18px;margin-top:6px}
+ #reg .intro{color:#66738F;font-size:13.5px;line-height:1.5;margin:2px 0 6px}
+ #regEdit{color:var(--sap);font-weight:600;cursor:pointer;text-decoration:underline}
 }
 </style></head>
 <body>
@@ -362,17 +386,17 @@ body.in #dock{display:flex}
       <rect x="78" y="38" width="3" height="20" fill="#1F3864"/><circle cx="79.5" cy="61" r="4" fill="#00a86b"/>
       <rect x="33" y="66" width="34" height="5" rx="2" fill="#1F3864"/><path d="M41 70l5 6 11-12" stroke="#00a86b" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
-    <h1>RESULT CARDS</h1>
+    <h1>Result Cards</h1>
     <div class="sub">School Result Management System</div>
   </div>
   <p class="purpose">Prepare class result statements and student result cards in minutes. Enter marks on your phone and get automatic totals, percentages, grades, positions and teacher evaluation - then save professional <b>PDF</b> and <b>Excel</b> files, even without internet.</p>
   <div class="chips"><span>&#10004; Marks entry for every teacher</span><span>&#10004; Auto grades &amp; positions</span><span>&#10004; Statement + Result Card</span><span>&#10004; PDF &amp; Excel</span><span>&#10004; Works offline</span></div>
   <form id="lf" autocomplete="on">
-    <h2>Login to continue</h2>
+    <h2>Welcome back</h2>
     <label for="lu">User name</label><input id="lu" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false">
     <label for="lp">Password</label><div class="pw"><input id="lp" name="password" type="password" autocomplete="current-password"><button type="button" id="lpt">SHOW</button></div>
     <div id="lerr"></div>
-    <button class="go" type="submit">LOGIN</button>
+    <button class="go" type="submit">Log in</button>
     <a class="lic" id="licLink">Received a new licence file? Tap here</a><input type="file" id="licFile" accept=".json,application/json,text/plain" hidden>
   </form>
   <div class="dev">Developer : <b>Ahmed Fraz</b></div>
@@ -528,19 +552,29 @@ const DEFAULT_EXPIRY = '2027-02-14'; /* built-in expiry date, used until the adm
 function getLicense() { try { const o = JSON.parse(localStorage.getItem(LIC_KEY) || 'null'); if (o && o.sig === licSig(o.expiry || '')) return o; } catch (e) {} return { expiry: DEFAULT_EXPIRY, sig: licSig(DEFAULT_EXPIRY) }; }
 function setLicense(expiry) { try { localStorage.setItem(LIC_KEY, JSON.stringify({ expiry: expiry || '', sig: licSig(expiry || '') })); } catch (e) {} }
 function applyLicense(o) { if (o && typeof o.expiry === 'string' && o.sig === licSig(o.expiry)) { setLicense(o.expiry); return true; } return false; }
-function licenseState() {
-  const L = getLicense(), exp = L ? L.expiry : '', t = todayStr(); let seen = '';
-  try { seen = localStorage.getItem(SEEN_KEY) || ''; } catch (e) {}
-  const clockBad = !!seen && (Date.parse(t) < Date.parse(seen) - 86400000);
-  if (!clockBad && (!seen || t > seen)) { try { localStorage.setItem(SEEN_KEY, t); } catch (e) {} }
-  const expired = !!exp && (t > exp || clockBad);
-  const days = exp ? Math.round((Date.parse(exp) - Date.parse(t)) / 86400000) : null;
-  return { exp, expired, days, clockBad };
+/* Last-seen date: saved (signed) every time the app opens. If the phone date is ever earlier than it, or the saved value was edited, the app locks. */
+const seenSig = d => sha256('SEEN|' + d + '|' + LIC_SALT);
+function readSeen() {
+  let raw = ''; try { raw = localStorage.getItem(SEEN_KEY) || ''; } catch (e) {}
+  if (!raw) return { d: '', tampered: false };
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return { d: raw, tampered: false }; /* older version stored it plain */
+  try { const o = JSON.parse(raw); if (o && /^\d{4}-\d{2}-\d{2}$/.test(o.d) && o.sig === seenSig(o.d)) return { d: o.d, tampered: false }; } catch (e) {}
+  return { d: '', tampered: true };
 }
+function licenseState() {
+  const L = getLicense(), exp = L ? L.expiry : '', t = todayStr(), sn = readSeen();
+  const clockBad = sn.tampered || (!!sn.d && t < sn.d);
+  if (!clockBad && (!sn.d || t > sn.d)) { try { localStorage.setItem(SEEN_KEY, JSON.stringify({ d: t, sig: seenSig(t) })); } catch (e) {} }
+  const expired = clockBad || (!!exp && t > exp);
+  const days = exp ? Math.round((Date.parse(exp) - Date.parse(t)) / 86400000) : null;
+  return { exp, expired, days, clockBad, lastSeen: sn.d };
+}
+licenseState(); /* record the date as soon as the app opens */
+document.addEventListener('visibilitychange', () => { if (!document.hidden && typeof ROLE !== 'undefined' && ROLE && ROLE !== 'admin' && licenseState().expired) location.reload(); });
 
 /* ================= CLOUD SYNC (Firebase Realtime Database - works offline and online) ================= */
-/* Put your Firebase Realtime Database URL here (or let the admin enter it in Settings > Cloud sync). */
-const FIREBASE_DB_URL = 'https://result-management-system-ryk-default-rtdb.firebaseio.com';
+/* No database is built in. Each school enters its OWN Firebase Realtime Database URL in Settings > Cloud sync. */
+const FIREBASE_DB_URL = '';
 const FB_KEY = 'rcs.fb', FB_NODE = 'resultCards', DIRTY_KEY = 'rcs.dirty';
 const CLOUD = { state: 'off', last: '', err: '', busy: false, again: false, timer: null };
 function fbCfg() { let o = {}; try { o = JSON.parse(localStorage.getItem(FB_KEY) || '{}') || {}; } catch (e) {} return { url: String(o.url || FIREBASE_DB_URL || '').trim().replace(/\/+$/, ''), auth: String(o.auth || '').trim() }; }
@@ -607,7 +641,7 @@ function initCloud() {
 
 /* ================= LOGIN SCREEN ================= */
 function showLogin() {
-  ROLE = ''; document.body.classList.remove('in'); const lg = document.getElementById('login'); lg.style.display = 'flex'; lg.scrollTop = 0;
+  ROLE = ''; const lg = document.getElementById('login'); lg.style.display = 'flex'; lg.scrollTop = 0;
   document.getElementById('lu').value = ''; document.getElementById('lp').value = ''; document.getElementById('lerr').textContent = '';
 }
 function afterLogin(role) {
@@ -621,7 +655,7 @@ function initLogin() {
     if (!role) { err.textContent = 'Wrong user name or password.'; return; }
     const st = licenseState();
     if (role !== 'admin' && st.expired) {
-      err.innerHTML = st.clockBad ? 'The date/time of this phone is wrong. Please set the correct date and try again.'
+      err.innerHTML = st.clockBad ? 'The date of this phone was set back (last used ' + esc(fmtDate(st.lastSeen)) + '). The app is locked. Set the correct date and try again.'
         : 'This software expired on <b>' + esc(fmtDate(st.exp)) + '</b>.<br>Please contact the administrator for a new licence file.';
       return;
     }
@@ -654,7 +688,7 @@ function go(name, p, noPush) {
   $('#title').textContent = fn.title || '';
   app().innerHTML = '';
   fn.render(app(), ui.cur.p);
-  window.scrollTo(0, 0); dockSync(name);
+  window.scrollTo(0, 0);
 }
 function back() { const prev = ui.stack.pop(); if (prev) go(prev.name, prev.p, true); else go('home', {}, true); }
 function classSelect(id, val) {
@@ -711,25 +745,32 @@ SCREENS.home = {
   render(el) {
     const name = D.settings.school || 'Set your school name in Settings';
     const lic = licenseState();
-    const tiles = [['marks', '&#9998;', 'Marks Entry'], ['statement', '&#128202;', 'Class Result'], ['cards', '&#127891;', 'Result Cards'], ['summary', '&#128200;', 'School Summary']];
-    tiles.push(['students', '&#128101;', 'Students'], ['classes', '&#127979;', 'Classes &amp; Subjects']);
-    tiles.push(['awards', '&#128221;', 'Award List'], ['tests', '&#128203;', 'Test Sheets'], ['datesheet', '&#128197;', 'Date Sheet'], ['attendance', '&#9989;', 'Attendance Sheets']);
-    tiles.push(['share', '&#128228;', 'Share &amp; Backup']);
-    tiles.push(['settings', '&#9881;', 'Settings']);
+    const T = { marks: ['Marks entry', 'Enter subject marks'], statement: ['Class result', 'Class result sheet'], cards: ['Result cards', 'Cards with student photos'], summary: ['School summary', 'Whole-school results'], students: ['Students', 'Names and photos'], classes: ['Classes &amp; subjects', 'Subjects and teachers'], awards: ['Award list', 'Printable award lists'], tests: ['Test sheets', 'Class test sheets'], datesheet: ['Date sheet', 'Exam schedule'], attendance: ['Attendance', 'Attendance sheets'], share: ['Share &amp; backup', 'Send files, keep a backup'], settings: ['Settings', 'School, grading, logos'] };
+    const groups = [['Results', ['marks', 'statement', 'cards', 'summary']], ['School', ['students', 'classes', 'awards', 'tests', 'datesheet', 'attendance']], ['Manage', ['share', 'settings']]];
     let warn = '';
-    if (lic.exp) { if (lic.expired) warn = `<div class="lbox bad">${ic('shield')}<div><b>Licence expired on ${esc(fmtDate(lic.exp))}.</b> Other users cannot log in. Set a new date in Settings.</div></div>`;
+    if (lic.exp) { if (lic.clockBad) warn = `<div class="lbox bad">${ic('shield')}<div><b>Phone date was set back.</b> Other users are locked until the correct date is set.</div></div>`; else if (lic.expired) warn = `<div class="lbox bad">${ic('shield')}<div><b>Licence expired on ${esc(fmtDate(lic.exp))}.</b> Other users cannot log in. Set a new date in Settings.</div></div>`;
       else if (lic.days <= 7) warn = `<div class="lbox warn">${ic('shield')}<div><b>Licence ends in ${lic.days} day(s)</b> (${esc(fmtDate(lic.exp))}).</div></div>`; }
     const nStu = D.classes.reduce((a, c) => a + c.students.length, 0), role = isAdmin() ? 'Administrator' : (ROLE === 'supervisor' ? 'Supervisor' : 'User');
     const chip = lic.exp ? `<span class="lchip ${lic.expired ? 'bad' : lic.days <= 7 ? 'warn' : 'ok'}">${ic('shield')} ${lic.expired ? 'Licence expired ' + esc(fmtDate(lic.exp)) : 'Licence until ' + esc(fmtDate(lic.exp)) + ' (' + lic.days + ' day' + (lic.days === 1 ? '' : 's') + ' left)'}</span>` : '';
-    el.innerHTML = `${warn}<div class="hero2"><div class="hgreet">${greet()}, ${role}</div><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div>
-      <div class="hchips"><span>${ic('classes')} ${D.classes.length} class(es)</span><span>${ic('students')} ${nStu} student(s)</span><span>${ic('user')} ${role}</span></div>
+    const prog = D.classes.map(c => { let rd = 0, pr = ''; try { const cp = computeClass(c); rd = cp.rows.filter(r => ['PASS', 'FAIL', 'ABSENT'].includes(r.status)).length; pr = cp.stats.result; } catch (e) {} return { n: c.name, t: c.students.length, rd, pr }; });
+    const ready = prog.reduce((a, x) => a + x.rd, 0);
+    const pc0 = nStu ? Math.round(ready / nStu * 100) : 0;
+    const progHTML = prog.length ? `<div class="card-box prog" style="margin-top:14px"><h3>Result progress <span class="pill">${pc0}% overall</span></h3>
+      <div class="prow all"><b>All classes</b><div class="pbar"><i style="width:${pc0}%"></i></div><small>${ready} / ${nStu} students</small></div>
+      ${prog.map(x => { const w = x.t ? Math.round(x.rd / x.t * 100) : 0; return `<div class="prow"><b>${esc(x.n)}</b><div class="pbar"><i style="width:${w}%"></i></div><small>${x.rd} / ${x.t}${x.rd && x.pr !== '' && x.pr !== null ? ' - ' + Number(x.pr).toFixed(0) + '% pass' : ''}</small></div>`; }).join('')}</div>` : '';
+    const pc = pc0, hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening';
+    el.innerHTML = `${warn}<div class="hero2"><div><div class="hgreet">${greet}</div><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div></div>
+      <div class="ring" title="${ready} of ${nStu} students have complete results"><svg viewBox="0 0 80 80"><circle class="rt" cx="40" cy="40" r="34"/><circle class="rv" cx="40" cy="40" r="34" pathLength="100" style="--v:${pc}"/></svg><div class="rn"><b>${pc}%</b><small>results ready</small></div></div>
+      <div class="hchips"><span>${ic('classes')} ${D.classes.length} class(es)</span><span>${ic('students')} ${nStu} student(s)</span><span>${ic('camera')} ${Object.keys(PH.m).length} photo(s)</span><span>${ic('user')} ${role}</span></div>
       <div class="hstat"><span id="syncst" data-st="${CLOUD.state}">${esc(syncText())}</span>${chip}</div></div>
-    <div class="tiles">${tiles.map((t, i) => { const c = TILE_COLORS[t[0]] || ['#2F5597', '#4C7BD1']; return `<div class="tile" data-go="${t[0]}" style="--c1:${c[0]};--c2:${c[1]};animation-delay:${i * 45}ms"><div class="ic" style="animation-delay:${i * 45}ms">${ic(t[0])}</div><div class="tl">${t[2]}</div><div class="td">${TD[t[0]] || ''}</div></div>`; }).join('')}</div>
-    <button class="btn alt lo" id="logout" style="width:100%;margin-top:14px">${ic('logout')} Log out</button>
-    <div class="muted" style="text-align:center;margin-top:14px">Developer : Ahmed Fraz</div>
+    ${progHTML}
+    ${groups.map(g => `<div class="sec">${g[0]}</div><div class="tiles">${g[1].map(k => { const c = TILE_COLORS[k] || ['#2F5597', '#4C7BD1']; return `<div class="tile" tabindex="0" role="button" data-go="${k}" style="--c1:${c[0]};--c2:${c[1]}"><div class="ic">${ic(k)}</div><div><div class="tl">${T[k][0]}</div><div class="td">${T[k][1]}</div></div></div>`; }).join('')}</div>`).join('')}
+    <button class="btn alt lo" id="logout" style="width:100%;margin-top:22px">${ic('logout')} Log out</button>
+    <div class="muted" style="text-align:center;margin-top:14px">Developer : Ahmed Fraz</div>${regGet() ? `<div class="muted" style="text-align:center">Registered: ${esc(regGet().school)} - <a id="regEdit">Edit details</a></div>` : ''}
     <div id="inst"></div>`;
     $('#logout').onclick = () => { showLogin(); };
-    $$('.tile', el).forEach(t => t.onclick = () => go(t.dataset.go));
+    if ($('#regEdit')) $('#regEdit').onclick = () => showRegister(true);
+    $$('.tile', el).forEach(t => { t.onclick = () => go(t.dataset.go); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(t.dataset.go); } }; });
     if (window._deferredInstall) { $('#inst').innerHTML = '<button class="btn alt" id="instBtn" style="width:100%;margin-top:12px">Install this app on the phone</button>'; $('#instBtn').onclick = () => { window._deferredInstall.prompt(); window._deferredInstall = null; }; }
   }
 };
@@ -783,7 +824,7 @@ ${isAdmin() ? `
       <label>Firebase Realtime Database URL</label><input id="fburl" placeholder="https://your-project-default-rtdb.firebaseio.com" value="${esc(fbCfg().url)}">
       <label>Database secret / auth token (optional)</label><input id="fbauth" value="${esc(fbCfg().auth)}">
       <button class="btn" id="fbsave">Save &amp; sync now</button>
-      <div class="muted">The app always works offline. Changes are saved on the phone and uploaded to Firebase automatically whenever the phone is online.</div></div>` : ''}
+      <div class="muted">No database is built in. Create your own free Firebase Realtime Database, paste its URL above and tap Save. The app always works offline; changes are saved on the phone and uploaded to your database whenever the phone is online.</div></div>` : ''}
     <button class="btn" id="saveS" style="width:100%">Save settings</button>`;
     if (isAdmin()) {
     const showLic = () => { const s = licenseState(); $('#licst').innerHTML = s.exp ? (s.expired ? '<b style="color:#C00000">Expired on ' : 'Valid until <b>') + esc(fmtDate(s.exp)) + '</b>' + (s.expired ? '' : ' (' + s.days + ' day(s) left)') : 'No expiry date is set.'; };
@@ -861,10 +902,10 @@ SCREENS.students = {
     const draw = () => {
       const c = clsById(ui.cls); if (!c) return;
       $('#body').innerHTML = `<div class="card-box"><h3>Import from Excel</h3><div class="muted">Excel (.xlsx) or CSV with columns <b>Roll No. (optional), Class, Student Name, Father Name</b> (the Database sheet of the PC workbook works as it is). With only <b>Student Name, Father Name</b>, students go into the class selected above.</div><input type="file" id="xf" accept=".xlsx,.csv,.txt"><div id="xres"></div></div>
-      <div class="card-box"><h3>${esc(c.name)} - ${c.students.length} / ${MAXSTU} students</h3>
+      <div class="card-box"><h3>${esc(c.name)} - ${c.students.length} / ${MAXSTU} students</h3><div class="muted" style="margin:-4px 0 6px">${PH.count(c)} of ${c.students.length} have a photo. Tap a picture to add or change a photo.</div>
         <label>Student name</label><input id="sn"><label>Father name</label><input id="sf"><button class="btn" id="addS">Add student</button>
         <label>Or paste many (one per line: name, father name)</label><textarea id="bulk" placeholder="ALI AHMAD, AHMAD KHAN"></textarea><button class="btn alt" id="addB">Add pasted list</button></div>
-        <div class="card-box">${c.students.map((s, i) => `<div class="stu"><div class="no">${rollOf(s, i)}</div><button class="av" data-p="${i}" aria-label="Student photo">${avHTML(s)}</button><div class="nm">${esc(s.name)}<small>${esc(s.father)}</small></div><button class="btn small alt" data-e="${i}" style="margin:0">Edit</button><button class="btn small red" data-d="${i}" style="margin:0">X</button></div>`).join('') || '<div class="muted">No students yet.</div>'}</div>`;
+        <div class="card-box">${c.students.map((s, i) => `<div class="stu"><div class="no">${rollOf(s, i)}</div><button class="avb" data-e="${i}" aria-label="Photo and details">${PH.av(s)}<i>${ic('camera')}</i></button><div class="nm">${esc(s.name)}<small>${esc(s.father)}</small></div><button class="btn small alt" data-e="${i}" style="margin:0">Edit</button><button class="btn small red" data-d="${i}" style="margin:0">X</button></div>`).join('') || '<div class="muted">No students yet.</div>'}</div>`;
       $('#xf').onchange = async e => { const f = e.target.files[0]; if (!f) return; const box = $('#xres'); box.innerHTML = '<div class="muted">Reading file...</div>';
         try { const data = await readStudentsFile(f); const plan = planStudentImport(data, ui.cls); if (!plan.length) { box.innerHTML = '<div class="muted" style="color:#C00000">No students found in this file.</div>'; return; }
           box.innerHTML = `<table class="t" style="margin-top:8px"><tr><th>Class</th><th>In file</th><th>New</th></tr>${plan.map(p => `<tr><td>${esc(p.name)}${p.exists ? '' : ' <span class="pill">new class</span>'}</td><td>${p.list.length}</td><td>${p.fresh}</td></tr>`).join('')}</table>
@@ -874,9 +915,8 @@ SCREENS.students = {
         } catch (err) { box.innerHTML = '<div class="muted" style="color:#C00000">Could not read this file: ' + esc(err.message || err) + '</div>'; } };
       $('#addS').onclick = () => { const n = $('#sn').value.trim(); if (!n) return; if (c.students.length >= MAXSTU) return toast('Maximum ' + MAXSTU + ' students per class'); c.students.push({ id: uid(), name: n, father: $('#sf').value.trim(), marks: {} }); save(); draw(); };
       $('#addB').onclick = () => { let add = 0; $('#bulk').value.split('\n').forEach(line => { line = line.trim(); if (!line || c.students.length >= MAXSTU) return; const parts = line.split(/\t|,|;/); c.students.push({ id: uid(), name: (parts[0] || '').trim(), father: (parts[1] || '').trim(), marks: {} }); add++; }); save(); toast(add + ' students added'); draw(); };
-      $$('[data-p]').forEach(b => b.onclick = () => photoStudio(c.students[+b.dataset.p], draw));
-      $$('[data-e]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.e]; const n = prompt('Student name', s.name); if (n === null) return; const f = prompt('Father name', s.father); s.name = n.trim() || s.name; if (f !== null) s.father = f.trim(); save(); draw(); });
-      $$('[data-d]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.d]; if (confirm('Delete ' + s.name + '? Roll numbers after this student will change.')) { phDel(s.id); c.students.splice(+b.dataset.d, 1); save(); draw(); } });
+      $$('[data-e]').forEach(b => b.onclick = () => { PH.sheet(c, c.students[+b.dataset.e], draw); });
+      $$('[data-d]').forEach(b => b.onclick = () => { const s = c.students[+b.dataset.d]; if (confirm('Delete ' + s.name + '? Roll numbers after this student will change.')) { PH.del(s.id); c.students.splice(+b.dataset.d, 1); save(); draw(); } });
     };
     if ($('#cs')) { $('#cs').onchange = e => { ui.cls = e.target.value; draw(); }; draw(); }
   }
@@ -1077,7 +1117,7 @@ SCREENS.marks = {
       const done = () => c.students.filter(st => st.marks && st.marks[s.id] !== undefined && st.marks[s.id] !== '').length;
       b.innerHTML = `${scanCardHTML()}<div class="card-box"><div class="muted">Total marks ${s.total}, passing ${r2(passMark(s))}. Type marks, tap <b>A</b> for absent. <span class="pill" id="cnt"></span></div>
       ${c.students.map((st, i) => { const v = st.marks ? st.marks[s.id] : undefined; const ab = v === 'A';
-        return `<div class="stu"><div class="no">${rollOf(st, i)}</div><div class="nm">${esc(st.name)}<small>${esc(st.father)}</small></div><input class="mk ${(!ab && v !== undefined && v !== '' && Number(v) < passMark(s)) ? 'bad' : ''}" inputmode="decimal" data-id="${st.id}" value="${ab ? '' : esc(v === undefined ? '' : v)}" ${ab ? 'disabled placeholder="Abs"' : ''}><button class="a ${ab ? 'on' : ''}" data-a="${st.id}">A</button></div>`; }).join('') || '<div class="muted">No students in this class.</div>'}</div>`;
+        return `<div class="stu"><div class="no">${rollOf(st, i)}</div>${PH.av(st, 'sm')}<div class="nm">${esc(st.name)}<small>${esc(st.father)}</small></div><input class="mk ${(!ab && v !== undefined && v !== '' && Number(v) < passMark(s)) ? 'bad' : ''}" inputmode="decimal" data-id="${st.id}" value="${ab ? '' : esc(v === undefined ? '' : v)}" ${ab ? 'disabled placeholder="Abs"' : ''}><button class="a ${ab ? 'on' : ''}" data-a="${st.id}">A</button></div>`; }).join('') || '<div class="muted">No students in this class.</div>'}</div>`;
       const upd = () => { $('#cnt').textContent = done() + ' / ' + c.students.length + ' entered'; };
       upd();
       bindScan(c, s, drawList);
@@ -1310,14 +1350,12 @@ async function cardsXlsx(comp, list) {
     const lab = (rr, c1, c2, t) => xPut(ws, rr, c1, rr, c2, t, { size: 11, bold: true, color: X_NAVY, h: 'left', indent: 1, box: true, boxColor: X_NAVY });
     const val = (rr, c1, c2, t) => xPut(ws, rr, c1, rr, c2, t, { size: 12, bold: true, box: true, boxColor: X_NAVY });
     const pos = (r.pos === '----' || !r.pos) ? '-' : r.pos;
-    const pb = await phB64(r.st.id), hasP = !!pb, nE = hasP ? 6 : 7;
-    lab(k0, 1, 2, "STUDENT'S NAME:"); val(k0, 3, nE, r.st.name);
-    lab(k0 + 1, 1, 2, "FATHER'S NAME:"); val(k0 + 1, 3, nE, r.st.father);
-    if (hasP) { xBox(ws, k0, 7, k0 + 1, 7, X_NAVY); ws.addImage(wb.addImage({ base64: pb, extension: 'jpeg' }), { tl: { col: 6.17, row: k0 - 0.96 }, ext: { width: 78, height: 104 }, editAs: 'oneCell' }); }
+    lab(k0, 1, 2, "STUDENT'S NAME:"); val(k0, 3, 7, r.st.name);
+    lab(k0 + 1, 1, 2, "FATHER'S NAME:"); val(k0 + 1, 3, 7, r.st.father);
     lab(k0 + 2, 1, 2, 'ROLL NO.:'); val(k0 + 2, 3, 3, r.roll); lab(k0 + 2, 4, 5, 'CLASS:'); val(k0 + 2, 6, 7, c.name);
     lab(k0 + 3, 1, 2, 'POSITION IN CLASS:'); val(k0 + 3, 3, 3, pos); lab(k0 + 3, 4, 5, 'FIRST POSITION HOLDER PERCENTAGE:'); val(k0 + 3, 6, 7, firstPct);
     lab(k0 + 4, 1, 2, 'NO. OF STUDENTS IN CLASS:'); val(k0 + 4, 3, 3, comp.stats.total); lab(k0 + 4, 4, 5, 'CLASS TEACHER:'); val(k0 + 4, 6, 7, c.teacher || '');
-    for (let k = 0; k < 5; k++) setH(k0 + k, hasP && k < 2 ? 42 : IH);
+    for (let k = 0; k < 5; k++) setH(k0 + k, IH);
     setH(k0 + 5, 8);
     // banner + header
     let rb = k0 + 6;
@@ -1325,7 +1363,7 @@ async function cardsXlsx(comp, list) {
     const rh = rb + 1;
     ['Sr. No.', 'Subjects', 'Total Marks', 'Obtaining Marks', 'Subject Percentage', 'Subject Result', 'Subject Grade'].forEach((t, i) => xPut(ws, rh, 1 + i, rh, 1 + i, t, { size: 13, bold: true, color: X_NAVY, box: true, boxColor: X_NAVY }));
     setH(rh, 42);
-    const fixed = [0, 1, 2, 3, 4, 5].reduce((a, k) => a + rowPts[r0 + k], 0) + 5 * IH + (hasP ? 24 : 0) + 8 + 30 + 42 + 28 + 36;
+    const fixed = [0, 1, 2, 3, 4, 5].reduce((a, k) => a + rowPts[r0 + k], 0) + 5 * IH + 8 + 30 + 42 + 28 + 36;
     let subjH;
     subjH = (cardH - fixed) / nS; if (subjH < 18) subjH = 18; if (subjH > 48) subjH = 48;
     const leftover = cardH - (fixed + subjH * nS);
@@ -1377,15 +1415,15 @@ const NATIVE_HDR_MM = 38; /* height the printed school header normally takes */
 const clampN = (v, a, b, d) => { v = Number(v); return isFinite(v) && v > 0 ? Math.min(b, Math.max(a, Math.round(v))) : d; };
 function cardHTML(comp, r, firstPct, ov) {
   const S = D.settings, c = comp.cls;
-  const o = Object.assign({ scheme: S.cardScheme, hdr: S.cardHdr, space: S.cardSpace, title: S.cardSpaceTitle }, ov || {});
-  const sch = clampN(o.scheme, 1, 10, 1), spaceMode = o.hdr === 'space';
+  const o = Object.assign({ scheme: S.cardScheme, hdr: S.cardHdr, space: S.cardSpace, title: S.cardSpaceTitle, tpl: S.cardTpl }, ov || {});
+  const sch = clampN(o.scheme, 1, 10, 1), spaceMode = o.hdr === 'space', tpl = clampN(o.tpl, 1, 6, 1), mm = (v, mx) => { v = Number(v); return isFinite(v) && v > 0 ? Math.min(mx, v) : 0; }, mL = mm(S.cardML, 40), mR = mm(S.cardMR, 40), mB = mm(S.cardMB, 60);
   const gap = clampN(o.space, 10, 100, 45) - 6; /* the page already has a 6 mm margin */
   const extra = spaceMode ? Math.min(20, Math.max(0, gap - NATIVE_HDR_MM)) : 0; /* give rows back the extra height the space takes */
-  const pu = phURL(r.st && r.st.id), phH = pu ? `<div class="pho"><img src="${pu}"></div>` : '';
   const titleTxt = esc((S.term + ' Examination - Session ' + S.session).toUpperCase());
   const L = S.leftLogo ? `<img src="${S.leftLogo}">` : '', R = S.rightLogo ? `<img src="${S.rightLogo}">` : '';
   const rows = comp.subs.map((s, j) => { const x = r.sj[j]; const bad = x.res === 'FAIL' || x.res === 'ABSENT';
     return `<div class="tr"><div>${j + 1}</div><div>${esc(s.name)}</div><div>${esc(s.total)}</div><div class="${bad ? 'fail' : ''}">${x.v === 'A' ? 'Absent' : esc(x.v)}</div><div class="${bad ? 'fail' : ''}">${x.sp === null ? '-' : x.sp.toFixed(2) + '%'}</div><div class="${x.res === 'PASS' ? 'pass' : 'fail'}">${x.res}</div><div>${esc(x.gr)}</div></div>`; }).join('');
+  const stPh = Number(S.cardPhoto === undefined ? 1 : S.cardPhoto) ? PH.m[r.st.id] : '', phOpen = stPh ? '<div class="idrow">' : '', phClose = stPh ? `<div class="pho"><img src="${stPh}"></div></div>` : '';
   const resTxt = r.status.charAt(0) + r.status.slice(1).toLowerCase();
   const remark = r.status === 'ABSENT' ? 'Absent in all subjects.' : remarkFor(r.grade);
   const pos = (r.pos === '----' || !r.pos) ? '-' : r.pos;
@@ -1395,23 +1433,23 @@ function cardHTML(comp, r, firstPct, ov) {
       ${S.city ? `<div class="cty">${esc(S.city)}</div>` : ''}${S.address ? `<div class="adr">${esc(S.address)}</div>` : ''}
       <div class="con">Contact: ${esc(S.contact)} &nbsp;&nbsp;&nbsp;&nbsp; Email: ${esc(S.email)}</div>
       <div class="exm">${titleTxt}</div></div><div class="lg r">${R}</div></div>`;
-  return `<div class="card cs${sch} sheetP"><div class="cdata" style="${extra ? 'height:' + (199.5 + extra) + 'mm' : ''}">
+  return `<div class="card cs${sch} tp${tpl} sheetP" style="box-sizing:border-box;padding:0 ${mR}mm 0 ${mL}mm"><div class="cdata" style="${extra ? 'height:' + (199.5 + extra) + 'mm' : ''}">
     ${headHTML}
-    ${phH ? '<div class="iw">' : ''}<div class="info">
+    ${phOpen}<div class="info">
       <div class="lb">STUDENT'S NAME:</div><div class="sp3">${esc(r.st.name)}</div>
       <div class="lb">FATHER'S NAME:</div><div class="sp3">${esc(r.st.father)}</div>
       <div class="lb">ROLL NO.:</div><div>${r.roll}</div><div class="lb">CLASS:</div><div>${esc(c.name)}</div>
       <div class="lb">POSITION IN CLASS:</div><div>${esc(pos)}</div><div class="lb">FIRST POSITION HOLDER PERCENTAGE:</div><div>${esc(firstPct)}</div>
       <div class="lb">NO. OF STUDENTS IN CLASS:</div><div>${comp.stats.total}</div><div class="lb">CLASS TEACHER:</div><div>${esc(c.teacher)}</div>
-    </div>
-    ${phH ? phH + '</div>' : ''}<div class="banner">Progress in Subjects</div>
+    </div>${phClose}
+    <div class="banner">Progress in Subjects</div>
     <div class="tbl">
       <div class="tr h"><div>Sr. No.</div><div>Subjects</div><div>Total Marks</div><div>Obtaining Marks</div><div>Subject Percentage</div><div>Subject Result</div><div>Subject Grade</div></div>
       ${rows}
       <div class="tr o"><div class="s2">Over All Result Status</div><div>${r.total}</div><div>${r.obt}</div><div>${pctTxt(r.pct)}</div><div class="${r.status === 'PASS' ? 'pass' : 'fail'}">${resTxt}</div><div>${esc(r.grade)}</div></div>
       <div class="tr o rem"><div class="s2">Teacher's Remarks</div><div class="s5">${esc(remark)}</div></div>
     </div></div>
-    <div class="sign"><div>Class Teacher</div><div>Principal</div></div></div>`;
+    <div class="sign" style="left:${mL}mm;right:${mR}mm;top:${275.7 - mB}mm"><div>Class Teacher</div><div>Principal</div></div></div>`;
 }
 function cardsFor(comp, filter, ov) {
   const first = comp.holders.length ? pctTxt(comp.holders[0].pct) : '-';
@@ -1440,6 +1478,10 @@ SCREENS.cards = {
         <div id="on" style="display:none"><label>Student</label><select id="os">${c.students.map((s, i) => `<option value="${i + 1}">${i + 1}. ${esc(s.name)}</option>`).join('')}</select></div>
         <div class="card-box" style="background:#F7F9FC;margin:8px 0">
           <label style="margin-top:0">Card design (10 schemes)</label><select id="csch">${CARD_SCHEMES.map((n, i) => `<option value="${i + 1}"${(+D.settings.cardScheme || 1) === i + 1 ? ' selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
+          <label>Student photo on card</label><select id="cph"><option value="1"${Number(D.settings.cardPhoto === undefined ? 1 : D.settings.cardPhoto) ? ' selected' : ''}>Print photo when available (${PH.count(c)} of ${c.students.length})</option><option value="0"${Number(D.settings.cardPhoto === undefined ? 1 : D.settings.cardPhoto) ? '' : ' selected'}>Do not print photos</option></select>
+          <label>Layout template (table and page style)</label><select id="ctp">${CARD_TEMPLATES.map((n, i) => `<option value="${i + 1}"${(+D.settings.cardTpl || 1) === i + 1 ? ' selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
+          <div class="row"><div><label>Left margin (mm)</label><input id="cml" type="number" min="0" max="40" value="${esc(D.settings.cardML || 0)}"></div><div><label>Right margin (mm)</label><input id="cmr" type="number" min="0" max="40" value="${esc(D.settings.cardMR || 0)}"></div></div>
+          <label>Bottom margin (mm) - raises the signature line</label><input id="cmb" type="number" min="0" max="60" value="${esc(D.settings.cardMB || 0)}">
           <button class="btn alt small" id="gal">Compare all 10 designs</button>
           <label>Header on the printout</label><select id="hdm"><option value="print"${D.settings.cardHdr !== 'space' ? ' selected' : ''}>Print school header (with logos)</option><option value="space"${D.settings.cardHdr === 'space' ? ' selected' : ''}>Leave blank space (letterhead paper)</option></select>
           <div id="hsr" style="display:${D.settings.cardHdr === 'space' ? 'block' : 'none'}"><div class="row"><div><label>Space from top edge of paper (mm)</label><input id="hsp" type="number" min="10" max="100" value="${esc(D.settings.cardSpace || 45)}"></div>
@@ -1455,6 +1497,9 @@ SCREENS.cards = {
       $('#hdm').onchange = e => { $('#hsr').style.display = e.target.value === 'space' ? 'block' : 'none'; setOpt('cardHdr', e.target.value); };
       $('#hsp').onchange = e => setOpt('cardSpace', clampN(e.target.value, 10, 100, 45));
       $('#hst').onchange = e => setOpt('cardSpaceTitle', +e.target.value);
+      $('#cph').onchange = e => setOpt('cardPhoto', +e.target.value);
+      $('#ctp').onchange = e => setOpt('cardTpl', +e.target.value);
+      [['cml', 'cardML', 40], ['cmr', 'cardMR', 40], ['cmb', 'cardMB', 60]].forEach(a => $('#' + a[0]).onchange = e => { const v = Math.min(a[2], Math.max(0, +e.target.value || 0)); e.target.value = v; setOpt(a[1], v); });
       $('#gal').onclick = () => {
         const real = cardsFor(comp, () => true), sm = real.length ? null : sampleCardParts();
         $('#prev').innerHTML = '<div class="card-box"><b>Tap a design to choose it</b>' + (sm ? '<div class="muted">Showing sample data - no student of this class has complete marks yet.</div>' : '') + '</div><div class="gal" id="galg"></div>';
@@ -1504,7 +1549,7 @@ function statementHTML(comp) {
   const rule = gs.map((g, i) => `<tr><td class="l">${esc(g.name)} Grade From</td><td>${i === gs.length - 1 && i > 0 ? g.from + ' to ' + (gs[i - 1].from - 1) + ' %' : g.from + '%'}</td></tr>`).join('');
   const gwise = comp.gradeCount.map(g => `<tr><td class="l">${esc(g.name)}</td><td>${g.n}</td></tr>`).join('') + `<tr><td class="l"><b>Total</b></td><td><b>${comp.gradeCount.reduce((a, g) => a + g.n, 0)}</b></td></tr>`;
   const rules = `<table><tr><td class="l">Passing marks: ${S.passPct}% of each subject</td></tr><tr><td class="l">${S.failLimit} or more failed subjects = Grade ${esc(S.failGrade)}</td></tr><tr><td class="l">Overall below ${S.minPct}% also fails</td></tr><tr><td class="l">${esc(S.failGrade)} graded students get no position</td></tr><tr><td class="l">Only PASS students get a position; equal marks share it</td></tr></table>`;
-  const hold = `<table><tr><th>Position</th><th>Student Name</th><th>Father Name</th><th>Obt. Marks</th><th>Total Marks</th><th>%age</th><th>Grade</th></tr>${comp.holders.map(h => `<tr><td>${esc(h.pos)}</td><td class="l">${esc(h.st.name)}</td><td class="l">${esc(h.st.father)}</td><td>${h.obt}</td><td>${h.total}</td><td>${h.pct.toFixed(2)}</td><td>${esc(h.grade)}</td></tr>`).join('')}</table>`;
+  const hold = `<table class="hld"><tr><th>Position</th><th>Student Name</th><th>Father Name</th><th>Obt. Marks</th><th>Total Marks</th><th>%age</th><th>Grade</th></tr>${comp.holders.map(h => `<tr><td>${esc(h.pos)}</td><td class="l">${esc(h.st.name)}</td><td class="l">${esc(h.st.father)}</td><td>${h.obt}</td><td>${h.total}</td><td>${h.pct.toFixed(2)}</td><td>${esc(h.grade)}</td></tr>`).join('')}</table>`;
   return `<div class="sheetP stm ss${clampN(S.stmScheme, 1, 5, 1)}">${head}<table>${th}<tbody>${body}</tbody></table>
     <div class="pb">${head}${teacherTbl}<div class="grid" style="margin-top:3mm"><div><div class="bar">CLASS STATISTICS</div>${kv([['No. of Total Students', st.total], ['No. of Pass Students', st.pass], ['No. of Fail Students', st.fail], ['No. of Absent Students', st.absent], ['No. of Appeared Students', st.appeared], ['Result (%)', st.result === '' ? '' : Number(st.result).toFixed(2)]])}
     <div class="bar">EXAM RULES</div>${rules}</div><div><div class="bar">GRADING RULE</div><table>${rule}</table><div class="bar">GRADE-WISE EVALUATION</div><table>${gwise}</table></div></div>
@@ -1621,15 +1666,140 @@ SCREENS.share = {
       let msg = '';
       if (o.type === 'pack') msg = importPack(o, $('#wset').checked);
       else if (o.type === 'marks') msg = importMarks(o);
-      else if (o.type === 'backup') { if (!canManage()) return $('#impres').textContent = 'Only the administrator or supervisor can restore a backup.'; if (!confirm('Replace ALL data on this phone with the backup?')) return; D = Object.assign(defaults(), o.data); save(); if (o.photos) phImport(o.photos); msg = 'Backup restored.'; }
+      else if (o.type === 'backup') { if (!canManage()) return $('#impres').textContent = 'Only the administrator or supervisor can restore a backup.'; if (!confirm('Replace ALL data on this phone with the backup?')) return; D = Object.assign(defaults(), o.data); Object.keys(o.photos || {}).forEach(k => PH.put(k, o.photos[k])); save(); msg = 'Backup restored.'; }
       else msg = 'Unknown file.';
       $('#impres').textContent = msg; toast('Done'); e.target.value = ''; }; r.readAsText(f); };
     if (adm) {
-    $('#bk').onclick = async () => { const d = new Date().toISOString().slice(0, 10); shareFile('result-backup-' + d + '.json', JSON.stringify({ type: 'backup', v: 1, data: D, photos: await phExport() })); };
-    $('#rst').onclick = () => { if (confirm('Delete ALL classes, students and marks on this phone?') && confirm('Really delete everything?')) { D = defaults(); save(); go('home', {}, true); toast('All data deleted'); } };
+    $('#bk').onclick = () => { const d = new Date().toISOString().slice(0, 10); shareFile('result-backup-' + d + '.json', JSON.stringify({ type: 'backup', v: 1, data: D, photos: PH.m })); };
+    $('#rst').onclick = () => { if (confirm('Delete ALL classes, students and marks on this phone?') && confirm('Really delete everything?')) { D = defaults(); Object.keys(PH.m).forEach(k => PH.del(k)); save(); go('home', {}, true); toast('All data deleted'); } };
     }
   }
 };
+
+/* ================= STUDENT PHOTOS (camera / gallery, crop, store on device) ================= */
+Object.assign(ICONS, {
+  camera: '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>',
+  upload: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>',
+  trash: '<polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/>',
+  crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/>',
+  rotate: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>'
+});
+function modal(html) {
+  const m = document.createElement('div'); m.className = 'mdl'; m.innerHTML = '<div class="sheetm"><div class="grab"></div>' + html + '</div>';
+  m.close = () => { document.removeEventListener('keydown', m._k); m.remove(); };
+  m._k = e => { if (e.key === 'Escape') m.close(); }; document.addEventListener('keydown', m._k);
+  m.onclick = e => { if (e.target === m) m.close(); };
+  document.body.appendChild(m); return m;
+}
+const PH = {
+  m: {}, db: null,
+  init() { return new Promise(res => {
+    try { Object.keys(localStorage).forEach(k => { if (k.indexOf('rcs.ph.') === 0) PH.m[k.slice(7)] = localStorage.getItem(k); }); } catch (e) {}
+    try { const q = indexedDB.open('rcs-photos', 1); q.onupgradeneeded = () => q.result.createObjectStore('p');
+      q.onsuccess = () => { PH.db = q.result; const c = PH.db.transaction('p').objectStore('p').openCursor();
+        c.onsuccess = () => { const k = c.result; if (k) { PH.m[k.key] = k.value; k.continue(); } else res(); }; c.onerror = () => res(); };
+      q.onerror = q.onblocked = () => res(); } catch (e) { res(); } }); },
+  put(id, d) { PH.m[id] = d; let ok = false;
+    if (PH.db) { try { PH.db.transaction('p', 'readwrite').objectStore('p').put(d, id); ok = true; } catch (e) {} }
+    if (!ok) { try { localStorage.setItem('rcs.ph.' + id, d); } catch (e) { toast('Photo could not be stored on this device'); } } },
+  del(id) { delete PH.m[id]; if (PH.db) { try { PH.db.transaction('p', 'readwrite').objectStore('p').delete(id); } catch (e) {} } try { localStorage.removeItem('rcs.ph.' + id); } catch (e) {} },
+  count: c => c.students.filter(s => PH.m[s.id]).length,
+  ini: n => String(n || '').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || '?',
+  av(st, k) { const d = PH.m[st.id]; return `<span class="av ${k || ''}">${d ? `<img src="${d}" alt="">` : esc(PH.ini(st.name))}</span>`; },
+  async load(file) {
+    let src = null;
+    if (window.createImageBitmap) { try { src = await createImageBitmap(file, { imageOrientation: 'from-image' }); } catch (e) {} }
+    if (!src) src = await new Promise((ok, no) => { const u = URL.createObjectURL(file), i = new Image(); i.onload = () => { URL.revokeObjectURL(u); ok(i); }; i.onerror = no; i.src = u; });
+    const w = src.width, h = src.height, k = Math.min(1, 1600 / Math.max(w, h)), c = document.createElement('canvas');
+    c.width = Math.round(w * k); c.height = Math.round(h * k); c.getContext('2d').drawImage(src, 0, 0, c.width, c.height); return c;
+  },
+  /* camera = phone camera app (capture), else gallery / computer file picker */
+  choose(camera, done) {
+    const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; if (camera) i.setAttribute('capture', 'environment');
+    i.onchange = async () => { const f = i.files[0]; if (!f) return; try { PH.edit(await PH.load(f), done); } catch (e) { toast('This image could not be opened'); } };
+    i.click();
+  },
+  /* crop editor: drag = move, pinch / wheel / slider = zoom, rotate, 3:4 portrait output 360x480 */
+  edit(src, done) {
+    let rot = 0, s0 = 1, s = 1, z = 1, cx = 0, cy = 0;
+    const m = modal(`<h3>Adjust photo</h3><div class="muted">Drag to move, pinch or slide to zoom.</div><div class="cw"><canvas id="pc"></canvas></div>
+      <div class="zr"><button id="zm" aria-label="Zoom out">&minus;</button><input type="range" id="pz" min="100" max="400" value="100"><button id="zp" aria-label="Zoom in">+</button></div>
+      <div class="acts" style="margin-top:4px"><button class="btn alt small lo" id="pr">${ic('rotate')} Rotate</button><button class="btn alt small" id="ps">Reset</button></div>
+      <div class="acts"><button class="btn alt" id="pcx">Cancel</button><button class="btn" id="pok">Use photo</button></div>`);
+    const cv = $('#pc', m), g = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1);
+    let VW = Math.min(300, innerWidth - 72), VH = VW * 4 / 3; if (VH > innerHeight * .46) { VH = innerHeight * .46; VW = VH * .75; }
+    cv.style.width = VW + 'px'; cv.style.height = VH + 'px'; cv.width = VW * dpr; cv.height = VH * dpr;
+    const dims = () => rot % 2 ? [src.height, src.width] : [src.width, src.height];
+    const clamp = () => { const d = dims(), hw = d[0] * s / 2, hh = d[1] * s / 2; cx = Math.min(hw, Math.max(VW - hw, cx)); cy = Math.min(hh, Math.max(VH - hh, cy)); };
+    const paint = (c, k) => { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, VW * k, VH * k); c.translate(cx * k, cy * k); c.rotate(rot * Math.PI / 2); c.scale(s * k, s * k); c.drawImage(src, -src.width / 2, -src.height / 2); c.restore(); };
+    const draw = () => { clamp(); $('#pz', m).value = Math.round(z * 100); paint(g, dpr); };
+    const setZ = (nz, px, py) => { nz = Math.min(4, Math.max(1, nz)); const ns = s0 * nz; cx = px - (px - cx) * ns / s; cy = py - (py - cy) * ns / s; s = ns; z = nz; };
+    const reset = () => { const d = dims(); s0 = Math.max(VW / d[0], VH / d[1]); z = 1; s = s0; cx = VW / 2; cy = VH / 2; draw(); };
+    const P = new Map();
+    cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); };
+    cv.onpointermove = e => { if (!P.has(e.pointerId)) return; const o = P.get(e.pointerId), a = [...P.values()]; P.set(e.pointerId, [e.clientX, e.clientY]); const b = [...P.values()];
+      if (b.length === 1) { cx += e.clientX - o[0]; cy += e.clientY - o[1]; }
+      else if (b.length === 2) { const d0 = Math.hypot(a[0][0] - a[1][0], a[0][1] - a[1][1]), d1 = Math.hypot(b[0][0] - b[1][0], b[0][1] - b[1][1]), r = cv.getBoundingClientRect(); if (d0 > 0) setZ(z * d1 / d0, (b[0][0] + b[1][0]) / 2 - r.left, (b[0][1] + b[1][1]) / 2 - r.top); }
+      draw(); };
+    cv.onpointerup = cv.onpointercancel = e => P.delete(e.pointerId);
+    cv.onwheel = e => { e.preventDefault(); const r = cv.getBoundingClientRect(); setZ(z * (e.deltaY < 0 ? 1.08 : .93), e.clientX - r.left, e.clientY - r.top); draw(); };
+    $('#pz', m).oninput = e => { setZ(e.target.value / 100, VW / 2, VH / 2); draw(); };
+    $('#zm', m).onclick = () => { setZ(z / 1.2, VW / 2, VH / 2); draw(); }; $('#zp', m).onclick = () => { setZ(z * 1.2, VW / 2, VH / 2); draw(); };
+    $('#pr', m).onclick = () => { rot = (rot + 1) % 4; reset(); }; $('#ps', m).onclick = () => { rot = 0; reset(); };
+    $('#pcx', m).onclick = () => m.close();
+    $('#pok', m).onclick = () => { const o = document.createElement('canvas'); o.width = 360; o.height = 480; paint(o.getContext('2d'), 360 / VW); const d = o.toDataURL('image/jpeg', .86); m.close(); done(d); };
+    reset();
+  },
+  /* student profile: name, father name and photo (take / upload / re-crop / remove) */
+  sheet(c, st, changed) {
+    const m = modal(`<h3>Student profile</h3><div class="pprev"><div class="pbox" id="pb"></div><div class="muted" id="pi"></div></div>
+      <div class="pgrid"><button class="pbtn" id="b1">${ic('camera')}Take photo</button><button class="pbtn" id="b2">${ic('upload')}Upload photo</button><button class="pbtn" id="b3">${ic('crop')}Crop / resize</button><button class="pbtn dng" id="b4">${ic('trash')}Remove photo</button></div>
+      <label>Student name</label><input id="en" value="${esc(st.name)}"><label>Father name</label><input id="ef" value="${esc(st.father)}">
+      <div class="acts"><button class="btn alt" id="ex">Cancel</button><button class="btn" id="es">Save</button></div>`);
+    const show = () => { const d = PH.m[st.id]; $('#pb', m).innerHTML = d ? `<img src="${d}" alt="">` : esc(PH.ini(st.name));
+      $('#pi', m).innerHTML = d ? 'Photo is printed on the result card.' : 'No photo yet. Take one with the camera or upload from the gallery or computer.'; $('#b3', m).style.display = $('#b4', m).style.display = d ? '' : 'none'; };
+    const set = d => { PH.put(st.id, d); st.ph = Date.now(); save(); show(); changed && changed(); toast('Photo saved'); };
+    $('#b1', m).onclick = () => PH.choose(true, set); $('#b2', m).onclick = () => PH.choose(false, set);
+    $('#b3', m).onclick = () => { const i = new Image(); i.onload = () => PH.edit(i, set); i.src = PH.m[st.id]; };
+    $('#b4', m).onclick = () => { if (!confirm('Remove this photo?')) return; PH.del(st.id); delete st.ph; save(); show(); changed && changed(); toast('Photo removed'); };
+    $('#ex', m).onclick = () => m.close();
+    $('#es', m).onclick = () => { st.name = $('#en', m).value.trim() || st.name; st.father = $('#ef', m).value.trim(); save(); m.close(); changed && changed(); };
+    show();
+  }
+};
+
+/* ================= REGISTRATION FORM (first run) ================= */
+const REG_KEY = 'rcs.reg', REG_SENT = 'rcs.reg.sent';
+/* Developer: paste a form/webhook URL here (Google Apps Script, Formspree, Firebase, etc.) to receive each registration as JSON. Leave empty to keep details on the device only. */
+const REGISTRATION = { endpoint: '' };
+const CARD_TEMPLATES = ['Classic Grid', 'Executive Lines', 'Modern Rounded', 'Formal Ledger (serif)', 'Minimal Elegant', 'Report Band'];
+function regGet() { try { return JSON.parse(localStorage.getItem(REG_KEY) || 'null'); } catch (e) { return null; } }
+function regSend(o) {
+  if (!REGISTRATION.endpoint || !navigator.onLine) return;
+  fetch(REGISTRATION.endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(Object.assign({ app: 'ResultCards', at: new Date().toISOString() }, o)) })
+    .then(() => { try { localStorage.setItem(REG_SENT, '1'); } catch (e) {} }).catch(() => {});
+}
+function showRegister(force) {
+  const cur = regGet();
+  if (cur && !force) { try { if (localStorage.getItem(REG_SENT) !== '1') regSend(cur); } catch (e) {} return; }
+  const f = [['user', 'User name', 'text', 'name'], ['school', 'School name', 'text', 'organization'], ['wa', 'WhatsApp no.', 'tel', 'tel'], ['email', 'Email', 'email', 'email'], ['addr', 'Address', 'text', 'street-address'], ['phone', 'Contact no.', 'tel', 'tel']];
+  const v = cur || {}, m = document.createElement('div'); m.className = 'mdl'; m.id = 'reg'; m.style.zIndex = 300;
+  m.innerHTML = `<div class="sheetm"><div class="grab"></div><h3>Welcome - register your school</h3><div class="intro">Please enter your details once to start using Result Cards.</div>
+    ${f.map(x => `<label for="rg_${x[0]}">${x[1]}</label><input id="rg_${x[0]}" type="${x[2]}" autocomplete="${x[3]}" value="${esc(v[x[0]] || '')}">`).join('')}
+    <div class="rerr" id="rgerr"></div><div class="acts">${force ? '<button class="btn alt" id="rgx">Cancel</button>' : ''}<button class="btn" id="rgs">Save and continue</button></div></div>`;
+  document.body.appendChild(m);
+  if (force) $('#rgx', m).onclick = () => m.remove();
+  $('#rgs', m).onclick = () => {
+    const o = {}; f.forEach(x => o[x[0]] = $('#rg_' + x[0], m).value.trim());
+    const bad = f.find(x => !o[x[0]]);
+    if (bad) { $('#rgerr', m).textContent = 'Please fill in: ' + bad[1]; $('#rg_' + bad[0], m).focus(); return; }
+    if (!/^\S+@\S+\.\S+$/.test(o.email)) { $('#rgerr', m).textContent = 'Please enter a valid email address.'; $('#rg_email', m).focus(); return; }
+    if (o.wa.replace(/\D/g, '').length < 7 || o.phone.replace(/\D/g, '').length < 7) { $('#rgerr', m).textContent = 'Please enter valid WhatsApp and contact numbers.'; return; }
+    try { localStorage.setItem(REG_KEY, JSON.stringify(o)); localStorage.removeItem(REG_SENT); } catch (e) {}
+    const S = D.settings; if (!S.school) S.school = o.school; if (!S.address) S.address = o.addr; if (!S.contact) S.contact = o.phone; if (!S.email) S.email = o.email; save();
+    regSend(o); m.remove(); toast('Registration saved');
+  };
+}
 
 /* ================= START ================= */
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window._deferredInstall = e; if (ui.cur && ui.cur.name === 'home') go('home', {}, true); });
@@ -1846,78 +2016,10 @@ document.getElementById('homeBtn').onclick = () => { ui.stack = []; go('home', {
   setTimeout(() => { if (!standalone()) draw(); }, 1800);
 })();
 if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
-
-/* ================= PREMIUM UI: dock, greeting ================= */
-const TD = { marks: 'Enter or scan marks', statement: 'Class result sheet', cards: 'Print student cards', summary: 'School-wide analysis', students: 'Records & photos', classes: 'Subjects & teachers', awards: 'Award lists', tests: 'Test sheets', datesheet: 'Exam schedule', attendance: 'Attendance sheets', share: 'Share & backup', settings: 'School profile' };
-const greet = () => { const h = new Date().getHours(); return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'; };
-(function () { const n = document.createElement('nav'); n.id = 'dock';
-  n.innerHTML = [['home', 'Home'], ['marks', 'Marks'], ['cards', 'Cards'], ['students', 'Students'], ['settings', 'Settings']].map(d => `<button data-d="${d[0]}">${ic(d[0])}<span>${d[1]}</span></button>`).join('');
-  document.body.appendChild(n); n.onclick = e => { const b = e.target.closest('button'); if (b) { ui.stack = []; go(b.dataset.d); } }; })();
-function dockSync(name) { document.body.classList.toggle('in', !!ROLE); $$('#dock button').forEach(b => b.classList.toggle('on', b.dataset.d === name)); }
-Object.assign(ICONS, {
-  camera: '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>',
-  image: '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>',
-  crop: '<path d="M6.13 1L6 16a2 2 0 0 0 2 2h15"/><path d="M1 6.13L16 6a2 2 0 0 1 2 2v15"/>',
-  trash: '<polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>',
-  check: '<polyline points="20 6 9 17 4 12"/>',
-  rotate: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>' });
-
-/* ================= STUDENT PHOTOS (IndexedDB - images never enter the main database or the cloud JSON) ================= */
-const PH = new Map(); let _pdb = null;
-const phURL = id => (id && PH.has(id)) ? PH.get(id).url : '';
-function phOpen() { return _pdb || (_pdb = new Promise((res, rej) => { try { const q = indexedDB.open('rcs-photos', 1); q.onupgradeneeded = () => q.result.createObjectStore('p'); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); } catch (e) { rej(e); } })); }
-async function phTx(mode, fn) { const db = await phOpen(); return new Promise((res, rej) => { const t = db.transaction('p', mode); fn(t.objectStore('p')); t.oncomplete = () => res(); t.onerror = () => rej(t.error); }); }
-function phSet(id, blob) { const o = PH.get(id); if (o) URL.revokeObjectURL(o.url); PH.set(id, { blob, url: URL.createObjectURL(blob) }); return phTx('readwrite', s => s.put(blob, id)).catch(() => toast('Photo could not be stored on this browser')); }
-function phDel(id) { const o = PH.get(id); if (o) URL.revokeObjectURL(o.url); PH.delete(id); phTx('readwrite', s => s.delete(id)).catch(() => {}); }
-async function phLoad() { try { const db = await phOpen(); await new Promise(res => { const c = db.transaction('p').objectStore('p').openCursor(); c.onsuccess = () => { const k = c.result; if (k) { PH.set(k.key, { blob: k.value, url: URL.createObjectURL(k.value) }); k.continue(); } else res(); }; c.onerror = () => res(); }); } catch (e) {} }
-const phB64 = id => PH.has(id) ? blobToB64(PH.get(id).blob) : Promise.resolve('');
-async function phExport() { const o = {}; for (const id of PH.keys()) o[id] = await phB64(id); return o; }
-function phImport(o) { Object.keys(o || {}).forEach(id => { try { const b = atob(o[id]), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); phSet(id, new Blob([u], { type: 'image/jpeg' })); } catch (e) {} }); }
-const initials = n => String(n || '?').trim().split(/\s+/).slice(0, 2).map(x => x[0]).join('').toUpperCase();
-const avHTML = s => phURL(s.id) ? `<img src="${phURL(s.id)}" alt="">` : `<span>${esc(initials(s.name))}</span><i>${ic('camera')}</i>`;
-async function loadImg(f) { try { return await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch (e) {} return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('This file is not a readable photo.')); i.src = URL.createObjectURL(f); }); }
-function photoStudio(st, done) {
-  const PW = 360, PT = 480; let img = null, rot = 0, z = 1, ox = 0, oy = 0;
-  const m = document.createElement('div'); m.className = 'pm';
-  m.innerHTML = `<div class="ps"><div class="pt"><div><b>${esc(st.name)}</b><small>Student photo - shown on the result card</small></div><button class="px" id="px" aria-label="Close">&times;</button></div>
-    <div class="pstage"><canvas id="pc" width="${PW}" height="${PT}"></canvas><div class="pg"></div><div class="pe" id="pe"></div></div>
-    <div class="pz" id="pz" style="display:none"><label>Zoom</label><input type="range" id="zr" min="1" max="4" step="0.01" value="1"><button class="btn alt small lo" id="rt" style="margin:0">${ic('rotate')} Rotate</button></div>
-    <div class="pb" id="pb"></div>
-    <input type="file" id="fcam" accept="image/*" capture="environment" hidden><input type="file" id="fup" accept="image/*" hidden></div>`;
-  document.body.appendChild(m); requestAnimationFrame(() => m.classList.add('on'));
-  const cv = $('#pc', m), g = cv.getContext('2d'), close = () => { m.classList.remove('on'); setTimeout(() => m.remove(), 260); };
-  const lim = () => { const w = rot % 2 ? img.height : img.width, h = rot % 2 ? img.width : img.height, s = Math.max(PW / w, PT / h) * z; return [Math.max(0, (w * s - PW) / 2), Math.max(0, (h * s - PT) / 2), s]; };
-  const draw = () => { g.fillStyle = '#fff'; g.fillRect(0, 0, PW, PT); if (!img) return; const [lx, ly, s] = lim(); ox = Math.min(lx, Math.max(-lx, ox)); oy = Math.min(ly, Math.max(-ly, oy));
-    g.save(); g.translate(PW / 2 + ox, PT / 2 + oy); g.rotate(rot * Math.PI / 2); g.scale(s, s); g.drawImage(img, -img.width / 2, -img.height / 2); g.restore(); };
-  const edit = () => { $('#pz', m).style.display = 'flex'; $('#zr', m).value = z; $('#pe', m).innerHTML = '';
-    $('#pb', m).innerHTML = `<button class="btn lo" id="bs">${ic('check')} Save photo</button><button class="btn alt lo" id="bx">Cancel</button>`;
-    $('#bx', m).onclick = home;
-    $('#bs', m).onclick = () => cv.toBlob(async b => { if (!b) return toast('Could not save the photo'); await phSet(st.id, b); toast('Photo saved'); if (done) done(); close(); }, 'image/jpeg', 0.86); };
-  function home() { img = null; $('#pz', m).style.display = 'none'; const has = PH.has(st.id);
-    $('#pe', m).innerHTML = has ? '' : `<span>${esc(initials(st.name))}</span><p>Add a clear, front-facing photo</p>`;
-    if (has) { const i = new Image(); i.onload = () => { img = i; rot = 0; z = 1; ox = oy = 0; draw(); }; i.src = phURL(st.id); } else draw();
-    $('#pb', m).innerHTML = `<button class="btn lo" id="bc">${ic('camera')} Take photo</button><button class="btn alt lo" id="bu">${ic('image')} ${has ? 'Replace from gallery' : 'Upload from gallery / computer'}</button>${has ? `<button class="btn alt lo" id="ba">${ic('crop')} Adjust &amp; crop</button><button class="btn red small lo" id="br">${ic('trash')} Remove photo</button>` : ''}`;
-    $('#bc', m).onclick = () => $('#fcam', m).click(); $('#bu', m).onclick = () => $('#fup', m).click();
-    if (has) { $('#ba', m).onclick = edit; $('#br', m).onclick = () => { if (confirm('Remove this student photo?')) { phDel(st.id); toast('Photo removed'); if (done) done(); close(); } }; } }
-  const pick = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { img = await loadImg(f); rot = 0; z = 1; ox = oy = 0; draw(); edit(); } catch (x) { toast(x.message || 'Could not open this photo'); } };
-  $('#fcam', m).onchange = pick; $('#fup', m).onchange = pick;
-  $('#zr', m).oninput = e => { z = +e.target.value; draw(); };
-  $('#rt', m).onclick = () => { rot = (rot + 1) % 4; ox = oy = 0; draw(); };
-  $('#px', m).onclick = close; m.onclick = e => { if (e.target === m) close(); };
-  const P = new Map(); let d0 = 1, z0 = 1; const editing = () => img && $('#pz', m).style.display !== 'none';
-  cv.onpointerdown = e => { if (!editing()) return; cv.setPointerCapture(e.pointerId); P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()]; d0 = Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; z0 = z; } };
-  cv.onpointermove = e => { if (!P.has(e.pointerId)) return; const p = P.get(e.pointerId), k = PW / cv.getBoundingClientRect().width;
-    if (P.size === 1) { ox += (e.clientX - p[0]) * k; oy += (e.clientY - p[1]) * k; }
-    P.set(e.pointerId, [e.clientX, e.clientY]);
-    if (P.size === 2) { const [a, b] = [...P.values()]; z = Math.min(4, Math.max(1, z0 * Math.hypot(a[0] - b[0], a[1] - b[1]) / d0)); $('#zr', m).value = z; }
-    draw(); };
-  cv.onpointerup = cv.onpointercancel = e => P.delete(e.pointerId);
-  cv.onwheel = e => { if (!editing()) return; e.preventDefault(); z = Math.min(4, Math.max(1, z - e.deltaY * 0.002)); $('#zr', m).value = z; draw(); };
-  home();
-}
-phLoad();
+PH.init();
 initLogin();
 showLogin();
+showRegister(false);
 initCloud();
 
 
