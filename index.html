@@ -175,6 +175,52 @@ td.l{text-align:left}
 .card.sheetP.tp6 .tr.h>div{background:#E9EDF4;color:#000;font-size:11pt}
 .card.sheetP.tp6 .tr:not(.h):not(.o)>div:nth-child(2){justify-content:flex-start;text-align:left;padding-left:2mm}
 .card.sheetP.tp6 .tr.o>div{background:var(--navy);color:#fff}.card.sheetP.tp6 .tr.o .fail,.card.sheetP.tp6 .tr.o .pass{color:#fff}
+/* ---- designs 11 and 12: very little ink (no fills, thin lines) ---- */
+.card.cs11{--navy:#000}
+.card.cs11 .info,.card.cs11 .tbl{border-left-width:.15mm;border-top-width:.15mm}
+.card.cs11 .info>div,.card.cs11 .tr>div{border-right-width:.15mm;border-bottom-width:.15mm}
+.card.cs11 .info>div:not(.lb),.card.cs11 .tr:not(.h)>div{font-weight:normal}
+.card.cs11 .banner{background:none;color:#000;border-top:.3mm solid #000;border-bottom:.3mm solid #000;letter-spacing:.4mm;font-size:13pt}
+.card.cs11 .tr .pass,.card.cs11 .tr .fail{color:#000}.card.cs11 .tr .fail{text-decoration:underline;font-weight:bold}
+.card.cs12{--navy:#555;font-family:Georgia,'Times New Roman',serif}.card.cs12 *{font-family:inherit}
+.card.cs12 .sch,.card.cs12 .exm{color:#222}
+.card.cs12 .chead{border-bottom:.3mm solid #777;padding-bottom:2mm}
+.card.cs12 .info,.card.cs12 .tbl{border-left:.15mm solid #888;border-top:.15mm solid #888}
+.card.cs12 .info>div,.card.cs12 .tr>div{border-right:.15mm solid #888;border-bottom:.15mm solid #888}
+.card.cs12 .info>div.lb{font-weight:normal;font-style:italic;color:#444}
+.card.cs12 .banner{background:none;color:#333;border-bottom:.3mm solid #777;text-align:left;letter-spacing:.6mm;text-transform:uppercase;font-size:12pt;padding:1mm 0}
+.card.cs12 .tr.h>div{color:#333}
+.card.cs12 .tr .pass,.card.cs12 .tr .fail{color:#222}.card.cs12 .tr .fail{font-style:italic}
+/* ---- layouts 7 and 8: ink saver (no fills, no frames, hairlines only) ---- */
+.card.sheetP.tp7::before,.card.sheetP.tp7::after,.card.sheetP.tp8::before,.card.sheetP.tp8::after{display:none!important}
+.card.sheetP.tp7 *,.card.sheetP.tp8 *{background:none!important;box-shadow:none!important}
+.card.sheetP.tp7 .chead,.card.sheetP.tp8 .chead{border-left:0;border-right:0}
+.card.sheetP.tp7,.card.sheetP.tp8{--navy:#333}
+.card.sheetP.tp7 .chead .sch,.card.sheetP.tp7 .chead .cty,.card.sheetP.tp7 .chead .adr,.card.sheetP.tp7 .chead .con,.card.sheetP.tp7 .chead .exm,.card.sheetP.tp8 .chead .sch,.card.sheetP.tp8 .chead .cty,.card.sheetP.tp8 .chead .adr,.card.sheetP.tp8 .chead .con,.card.sheetP.tp8 .chead .exm,.card.sheetP.tp7 .exm.hx,.card.sheetP.tp8 .exm.hx,.card.sheetP.tp7 .banner,.card.sheetP.tp8 .banner{color:#000!important}
+.card.sheetP.tp7 .info{border:0;border-top:.2mm solid #666;grid-template-columns:22% 1fr 22% 1fr}
+.card.sheetP.tp7 .info>div{border:0;border-bottom:.15mm dotted #888;font-weight:normal;min-height:8mm;justify-content:flex-start;text-align:left}
+.card.sheetP.tp7 .info>div.lb{font-size:9pt;color:#555;padding-left:0}
+.card.sheetP.tp7 .idrow .pho{border:.2mm solid #666;margin-left:3mm}
+.card.sheetP.tp7 .banner{color:#000;text-align:left;border-bottom:.3mm solid #000;padding:1mm 0;letter-spacing:.4mm;text-transform:uppercase;font-size:12pt}
+.card.sheetP.tp7 .tbl{border:0}
+.card.sheetP.tp7 .tr>div{border:0;border-bottom:.15mm solid #AAA;font-weight:normal;font-size:11pt;color:#000}
+.card.sheetP.tp7 .tr.h>div{font-weight:bold;font-size:10pt;border-bottom:.4mm solid #000}
+.card.sheetP.tp7 .tr.o:not(.rem)>div{font-weight:bold}
+.card.sheetP.tp7 .tr:not(.h):not(.o)>div:nth-child(2){justify-content:flex-start;text-align:left;padding-left:2mm}
+.card.sheetP.tp7 .tr .pass,.card.sheetP.tp7 .tr .fail,.card.sheetP.tp8 .tr .pass,.card.sheetP.tp8 .tr .fail{color:#000}
+.card.sheetP.tp7 .tr .fail,.card.sheetP.tp8 .tr .fail{font-weight:bold;text-decoration:underline}
+.card.sheetP.tp8 .cdata{border:.25mm solid #444;padding:2mm 3mm 0;box-sizing:border-box;margin:1mm 2mm 0}
+.card.sheetP.tp8 .chead{border-bottom:.2mm solid #444;padding-bottom:2mm}
+.card.sheetP.tp8 .info{border:0;margin-top:2mm;grid-template-columns:20% 1fr 24% 1fr}
+.card.sheetP.tp8 .info>div{border:0;font-weight:normal;min-height:7.5mm;justify-content:flex-start;text-align:left;font-size:11pt}
+.card.sheetP.tp8 .info>div.lb{font-weight:bold;font-size:9pt;color:#000;padding-left:0}
+.card.sheetP.tp8 .idrow .pho{border:.2mm solid #444;margin-left:3mm}
+.card.sheetP.tp8 .banner{color:#000;text-align:center;font-size:12pt;letter-spacing:.5mm;text-transform:uppercase;border-top:.2mm solid #444;border-bottom:.2mm solid #444;padding:1mm}
+.card.sheetP.tp8 .tbl{border:0}
+.card.sheetP.tp8 .tr>div{border:0;border-bottom:.1mm dashed #999;font-weight:normal;font-size:11pt;color:#000}
+.card.sheetP.tp8 .tr.h>div{font-weight:bold;font-size:9.5pt;border-bottom:.3mm solid #444}
+.card.sheetP.tp8 .tr.o>div{font-weight:bold;border-top:.2mm solid #444}
+.card.sheetP.tp8 .tr.rem>div{font-weight:normal;border-bottom:0}
 /* class result statement: student data at 12 pt */
 .stm tbody td,.stm table.hld td{font-size:12pt}
 .stm tbody td{padding:.8mm 1mm}.stm tbody td.l,.stm table.hld td.l{white-space:nowrap}
@@ -372,6 +418,110 @@ td.l{text-align:left}
  #reg .intro{color:#66738F;font-size:13.5px;line-height:1.5;margin:2px 0 6px}
  #regEdit{color:var(--sap);font-weight:600;cursor:pointer;text-decoration:underline}
 }
+
+@media screen{
+/* ===== tabs (Home / Status), status screen, theme picker, photo background tools ===== */
+.tabsw{display:flex;gap:6px;background:rgba(255,255,255,.62);border:1px solid var(--ring);border-radius:18px;padding:4px;margin-bottom:14px}
+.tabsw button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;border:0;background:none;border-radius:14px;padding:10px 8px;font:700 14px var(--ui);color:#55638A;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+.tabsw button .sv{width:17px;height:17px}
+.tabsw button.on{background:linear-gradient(135deg,var(--sap2),var(--sap));color:#fff;box-shadow:0 8px 16px -8px var(--sap)}
+.ring{cursor:pointer}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat3>div{background:var(--th-soft,#EEF3FF);border-radius:16px;padding:12px 6px}
+.stat3 b{display:block;font-family:var(--serif);font-size:21px;color:var(--ink)}
+.stat3 small{font-size:11.5px;color:#66738F;font-weight:600}
+.prow.full .pbar i{background:linear-gradient(90deg,#1FB36B,#37E39B)}
+.prow.full small{color:#1B8A55;font-weight:700}
+.thm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+@media(min-width:720px){.thm{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.thb{display:flex;align-items:center;gap:10px;padding:10px;border-radius:16px;border:2px solid var(--ring);background:rgba(255,255,255,.7);cursor:pointer;font:600 13px var(--ui);color:var(--ink);text-align:left}
+.thb .sw{width:34px;height:34px;border-radius:11px;flex:0 0 auto;box-shadow:0 6px 12px -6px rgba(0,0,0,.45)}
+.thb.on{border-color:var(--sap2);box-shadow:0 0 0 3px var(--th-focus,rgba(74,116,245,.18))}
+details.fsd{margin-top:10px;border:1px solid var(--ring);border-radius:14px;padding:8px 12px;background:rgba(255,255,255,.5)}
+details.fsd summary{font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.bgbox{margin:12px 0 4px;padding:10px 12px;border:1px solid var(--ring);border-radius:16px;background:rgba(255,255,255,.55)}
+.bgbox label.ckl{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:700;color:var(--ink)}
+.bgbox input[type=checkbox]{width:20px;height:20px;padding:0;flex:0 0 auto}
+.bgbox input[type=range]{padding:0;border:0;box-shadow:none;background:none;accent-color:var(--sap)}
+.bgsw{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.bgs{width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #9AA7BD;padding:0;cursor:pointer}
+.bgs.on{box-shadow:0 0 0 3px var(--sap2)}
+.bgsw input[type=color]{width:44px;height:36px;padding:2px;border-radius:10px;flex:0 0 auto}
+.sheetm .acts{position:sticky;bottom:-1px;padding:10px 0 2px;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.97) 28%)}
+.bgrow{display:flex;gap:12px;align-items:center;margin-top:8px}.bgrow canvas{width:90px;height:120px;border-radius:10px;border:1px solid #9AA7BD;background:#fff;flex:0 0 auto}
+}
+/* ===== 5 app themes (Settings > App theme). Screen only - printouts are never affected ===== */
+@media screen{
+html[data-th="emerald"]{--ink:#0A2A22;--sap:#0B7A5A;--sap2:#1FAF84;--mint:#E3A92F;--ring:rgba(10,42,34,.1);--th-bg:#EDF6F1;--th-a:rgba(31,175,132,.2);--th-b:rgba(227,169,47,.14);--th-h1:#06271F;--th-h2:#0D5C44;--th-ha:rgba(227,169,47,.45);--th-hb:rgba(31,175,132,.55);--th-hs:rgba(6,39,31,.7);--th-t1:#0B7A5A;--th-t2:#27C79A;--th-t3:#C98A0B;--th-t4:#F2BE55;--th-soft:#DDF1E8;--th-line:#BFE0D0;--th-focus:rgba(31,175,132,.2)}
+html[data-th="violet"]{--ink:#1E1240;--sap:#5B2BD0;--sap2:#8B5CF6;--mint:#EC4899;--ring:rgba(30,18,64,.1);--th-bg:#F3EFFC;--th-a:rgba(139,92,246,.2);--th-b:rgba(236,72,153,.12);--th-h1:#1E1240;--th-h2:#4C1D95;--th-ha:rgba(236,72,153,.5);--th-hb:rgba(139,92,246,.6);--th-hs:rgba(30,18,64,.7);--th-t1:#5B2BD0;--th-t2:#8B5CF6;--th-t3:#DB2777;--th-t4:#F472B6;--th-soft:#E9E0FB;--th-line:#D3C3F5;--th-focus:rgba(139,92,246,.22)}
+html[data-th="sunset"]{--ink:#3A1409;--sap:#D9480F;--sap2:#F97316;--mint:#F43F5E;--ring:rgba(58,20,9,.1);--th-bg:#FFF3EA;--th-a:rgba(249,115,22,.2);--th-b:rgba(244,63,94,.12);--th-h1:#3A1409;--th-h2:#9A3412;--th-ha:rgba(251,191,36,.5);--th-hb:rgba(244,63,94,.5);--th-hs:rgba(58,20,9,.7);--th-t1:#D9480F;--th-t2:#FB923C;--th-t3:#E11D48;--th-t4:#FB7185;--th-soft:#FFE4D1;--th-line:#F8CDAE;--th-focus:rgba(249,115,22,.22)}
+html[data-th="rose"]{--ink:#3B1A2A;--sap:#B5476B;--sap2:#E58AA6;--mint:#C9A24B;--ring:rgba(59,26,42,.1);--th-bg:#FBF0F3;--th-a:rgba(229,138,166,.22);--th-b:rgba(201,162,75,.14);--th-h1:#3B1A2A;--th-h2:#7A2E4E;--th-ha:rgba(201,162,75,.5);--th-hb:rgba(229,138,166,.55);--th-hs:rgba(59,26,42,.7);--th-t1:#B5476B;--th-t2:#E58AA6;--th-t3:#B8892B;--th-t4:#E6C46D;--th-soft:#F9DFE6;--th-line:#EFC3CF;--th-focus:rgba(229,138,166,.25)}
+html[data-th="midnight"]{--ink:#E6ECFF;--sap:#3F73F0;--sap2:#6C97FF;--mint:#22D3C5;--ring:rgba(255,255,255,.13);--glass:rgba(22,31,62,.78);--th-bg:#0A1024;--th-a:rgba(63,115,240,.28);--th-b:rgba(34,211,197,.16);--th-h1:#101A3E;--th-h2:#1D2F77;--th-ha:rgba(34,211,197,.4);--th-hb:rgba(108,151,255,.5);--th-hs:rgba(0,0,0,.8);--th-t1:#3F73F0;--th-t2:#6C97FF;--th-t3:#14B8A6;--th-t4:#5EEAD4;--th-soft:#1B2750;--th-line:#2E3C70;--th-focus:rgba(108,151,255,.28);color-scheme:dark}
+html[data-th]{background:var(--th-bg)}
+body{min-height:100vh}
+html[data-th] body{background:radial-gradient(60% 40% at 90% 0%,var(--th-a),transparent 70%),radial-gradient(50% 35% at 0% 30%,var(--th-b),transparent 70%),var(--th-bg) fixed}
+html[data-th] .hero2{background:radial-gradient(110% 140% at 100% 0%,var(--th-ha),transparent 55%),radial-gradient(90% 120% at 0% 100%,var(--th-hb),transparent 60%),linear-gradient(135deg,var(--th-h1),var(--th-h2));box-shadow:0 28px 50px -22px var(--th-hs)}
+html[data-th] .hero2 .hgreet,html[data-th] .hero2 .hsub,html[data-th] .ring .rn small,html[data-th] .hstat{color:rgba(255,255,255,.82)}
+html[data-th] button.btn{background:linear-gradient(135deg,var(--sap2),var(--sap));box-shadow:0 10px 20px -10px var(--sap)}
+html[data-th] button.btn.red{background:linear-gradient(135deg,#E5484D,#B91C2B);box-shadow:0 10px 20px -10px rgba(185,28,43,.7)}
+html[data-th] button.btn.alt{background:rgba(255,255,255,.9);color:var(--sap);border-color:var(--th-line);box-shadow:none}
+html[data-th] input,html[data-th] select,html[data-th] textarea{border-color:var(--th-line)}
+html[data-th] input:focus,html[data-th] select:focus,html[data-th] textarea:focus{border-color:var(--sap2);box-shadow:0 0 0 4px var(--th-focus)}
+html[data-th] button:focus-visible,html[data-th] .tile:focus-visible,html[data-th] .avb:focus-visible{outline-color:var(--sap2)}
+html[data-th] .pill{background:var(--th-soft);color:var(--sap)}
+html[data-th] table.t th{background:var(--th-soft)}html[data-th] table.t th,html[data-th] table.t td{border-color:var(--th-line)}
+html[data-th] table.t tr:hover td{background:var(--th-soft)}
+html[data-th] .tile:nth-child(odd){--c1:var(--th-t1)!important;--c2:var(--th-t2)!important}
+html[data-th] .tile:nth-child(even){--c1:var(--th-t3)!important;--c2:var(--th-t4)!important}
+html[data-th] .pbar{background:var(--th-soft)}
+html[data-th] .av,html[data-th] .pbox{background:linear-gradient(135deg,var(--th-soft),var(--th-line))}
+html[data-th] .avb i{background:var(--sap)}
+html[data-th] .sec{color:var(--sap)}
+html[data-th] .stu button.a,html[data-th] .pbtn,html[data-th] .zr button{border-color:var(--th-line);color:var(--sap)}
+html[data-th] #login{background:radial-gradient(70% 50% at 85% 0%,var(--th-ha),transparent 60%),radial-gradient(70% 60% at 0% 100%,var(--th-hb),transparent 60%),linear-gradient(160deg,var(--th-h1),var(--th-h2))}
+html[data-th] #login .go,html[data-th] #instBar .go{background:linear-gradient(135deg,var(--sap2),var(--sap));box-shadow:0 14px 28px -12px var(--sap)}
+/* midnight = dark mode */
+html[data-th="midnight"] header#top{background:rgba(12,18,40,.8)}
+html[data-th="midnight"] header#top button{background:#18224A;color:var(--ink);border-color:var(--ring)}
+html[data-th="midnight"] .card-box{border-color:rgba(255,255,255,.08);box-shadow:0 12px 32px -18px rgba(0,0,0,.75),0 0 0 1px var(--ring)}
+html[data-th="midnight"] .card-box .card-box,html[data-th="midnight"] .card-box[style*="F7F9FC"]{background:rgba(255,255,255,.05)!important}
+html[data-th="midnight"] .tile{border-color:rgba(255,255,255,.08);box-shadow:0 12px 28px -18px rgba(0,0,0,.8),0 0 0 1px var(--ring)}
+html[data-th="midnight"] label{color:#A9B6DC}
+html[data-th="midnight"] .muted,html[data-th="midnight"] .tile .td,html[data-th="midnight"] .stu .nm small,html[data-th="midnight"] .stu .no,html[data-th="midnight"] .prow small,html[data-th="midnight"] .stat3 small{color:#9AA8D0}
+html[data-th="midnight"] input,html[data-th="midnight"] select,html[data-th="midnight"] textarea{background:#121B3A;border-color:#2E3C70;color:var(--ink)}
+html[data-th="midnight"] ::placeholder{color:#6F7EA8}
+html[data-th="midnight"] button.btn.alt{background:#18224A;color:#BFD0FF;border-color:#2E3C70}
+html[data-th="midnight"] table.t th{background:#1B2750;color:var(--ink)}
+html[data-th="midnight"] table.t td{color:var(--ink)}
+html[data-th="midnight"] table.t tr:hover td{background:rgba(255,255,255,.05)}
+html[data-th="midnight"] [style*="background:#FFF6D6"]{background:#4A3F12!important}
+html[data-th="midnight"] .stu{border-bottom-color:#243059}.stu:hover{background:rgba(255,255,255,.04)}
+html[data-th="midnight"] .stu input.bad{background:#4A1D28}
+html[data-th="midnight"] .stu button.a,html[data-th="midnight"] .pbtn,html[data-th="midnight"] .zr button{background:#18224A;color:#BFD0FF;border-color:#2E3C70}
+html[data-th="midnight"] .stu button.a.on{background:var(--bad);color:#fff}
+html[data-th="midnight"] .pbtn.dng{color:#FF8A94;border-color:#6B2A35}
+html[data-th="midnight"] .pill{background:#243468;color:#CFE0FF}
+html[data-th="midnight"] .pbar{background:#1F2A52}
+html[data-th="midnight"] .prow{border-bottom-color:#243059}.prow.all{border-bottom-color:#2E3C70}
+html[data-th="midnight"] .prow.full small{color:#5EEAA8}
+html[data-th="midnight"] .sec{color:#8FB0FF}
+html[data-th="midnight"] .sheetm{background:rgba(16,24,50,.97)}
+html[data-th="midnight"] .grab{background:#33427A}
+html[data-th="midnight"] .stm,html[data-th="midnight"] .sheetP{background:#fff}
+html[data-th="midnight"] .sheetm .acts{background:linear-gradient(rgba(16,24,50,0),rgba(16,24,50,.97) 28%)}
+html[data-th="midnight"] .lbox{background:#18224A}
+html[data-th="midnight"] .lbox.warn{color:#FFE9A3}
+html[data-th="midnight"] .gcell{background:#18224A;border-color:#2E3C70}html[data-th="midnight"] .gcell.on{border-color:#37E39B;box-shadow:0 0 0 2px #37E39B}
+html[data-th="midnight"] .gl{color:#BFD0FF}
+html[data-th="midnight"] #toast{background:#2A3A73;color:#fff}
+html[data-th="midnight"] .tabsw,html[data-th="midnight"] .thb,html[data-th="midnight"] details.fsd,html[data-th="midnight"] .bgbox{background:rgba(255,255,255,.05)}
+html[data-th="midnight"] .tabsw button{color:#9AA8D0}html[data-th="midnight"] .tabsw button.on{color:#fff}
+html[data-th="midnight"] .stat3>div{background:#1B2750}
+html[data-th="midnight"] .logoPrev{background:#fff}
+html[data-th="midnight"] #instBar{background:#18224A;color:var(--ink)}html[data-th="midnight"] #instBar b{color:#BFD0FF}html[data-th="midnight"] #instBar .no{background:#243468;color:#CFE0FF}
+html[data-th="midnight"] #regEdit{color:#8FB0FF}
+html[data-th="midnight"] a{color:#8FB0FF}
+}
 </style></head>
 <body>
 <div id="login">
@@ -405,6 +555,7 @@ td.l{text-align:left}
 <main id="app"></main>
 <div id="toast"></div>
 <div id="printArea"></div>
+<script>try{var _t=localStorage.getItem("rcs.theme");if(_t&&_t!=="default")document.documentElement.setAttribute("data-th",_t)}catch(e){}</script>
 <script src="exceljs.min.js"></script>
 <script>
 /* ================= DATA ================= */
@@ -540,7 +691,7 @@ let ROLE = '';
 const isAdmin = () => ROLE === 'admin';
 const canManage = () => ROLE === 'admin' || ROLE === 'supervisor';
 function tryLogin(u, p) { u = (u || '').trim().toLowerCase(); const a = AUTH[u]; if (!a) return ''; const h = (D && D.auth && D.auth[u]) || a.h; return sha256('RCS|' + u + '|' + p) === h ? a.role : ''; }
-const USER_SCREENS = ['home', 'marks', 'statement', 'cards', 'summary', 'share', 'settings', 'students', 'classes', 'classEdit', 'awards', 'tests', 'datesheet', 'attendance'];
+const USER_SCREENS = ['home', 'status', 'marks', 'statement', 'cards', 'summary', 'share', 'settings', 'students', 'classes', 'classEdit', 'awards', 'tests', 'datesheet', 'attendance'];
 
 /* ================= LICENCE (expiry date) ================= */
 const LIC_KEY = 'rcs.lic', SEEN_KEY = 'rcs.seen', LIC_SALT = 'RCS-lic-2026';
@@ -730,6 +881,7 @@ const ICONS = {
   attendance: '<polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
   share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>',
   settings: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
+  status: '<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
   chev: '<polyline points="15 18 9 12 15 6"/>',
   home: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
   logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>',
@@ -738,6 +890,46 @@ const ICONS = {
 };
 const ic = k => `<svg class="sv" viewBox="0 0 24 24" aria-hidden="true">${ICONS[k] || ''}</svg>`;
 const TILE_COLORS = { marks: ['#2F5597', '#4C7BD1'], statement: ['#0E8A7D', '#17B8A6'], cards: ['#7B3FE4', '#A56BFF'], summary: ['#E07B00', '#FFAA33'], students: ['#D6336C', '#FF6B9A'], classes: ['#1C7ED6', '#4DABF7'], awards: ['#E0A800', '#FFD43B'], tests: ['#2B8A3E', '#51CF66'], datesheet: ['#6741D9', '#9775FA'], attendance: ['#0CA678', '#38D9A9'], share: ['#1098AD', '#3BC9DB'], settings: ['#495057', '#868E96'] };
+
+/* ================= TABS + STATUS ================= */
+const tabsHTML = a => `<div class="tabsw" role="tablist"><button type="button" role="tab" data-tab="home" class="${a === 'home' ? 'on' : ''}">${ic('home')} Home</button><button type="button" role="tab" data-tab="status" class="${a === 'status' ? 'on' : ''}">${ic('status')} Status</button></div>`;
+const bindTabs = el => $$('.tabsw button', el).forEach(b => b.onclick = () => { if (!b.classList.contains('on')) go(b.dataset.tab, {}, true); });
+function progData() {
+  const nStu = D.classes.reduce((a, c) => a + c.students.length, 0);
+  const prog = D.classes.map(c => { let rd = 0, pr = ''; try { const cp = computeClass(c); rd = cp.rows.filter(r => ['PASS', 'FAIL', 'ABSENT'].includes(r.status)).length; pr = cp.stats.result; } catch (e) {} return { n: c.name, t: c.students.length, rd, pr }; });
+  const ready = prog.reduce((a, x) => a + x.rd, 0);
+  return { nStu, prog, ready, pc0: nStu ? Math.round(ready / nStu * 100) : 0 };
+}
+SCREENS.status = {
+  title: 'Status',
+  render(el) {
+    const P = progData(), full = P.prog.filter(x => x.t && x.rd === x.t).length;
+    const bars = P.prog.length ? `<div class="card-box prog"><h3>Result progress <span class="pill">${P.pc0}% overall</span></h3>
+      <div class="prow all"><b>All classes</b><div class="pbar"><i style="width:${P.pc0}%"></i></div><small>${P.ready} / ${P.nStu} students</small></div>
+      ${P.prog.map(x => { const w = x.t ? Math.round(x.rd / x.t * 100) : 0, done = x.t && x.rd === x.t; return `<div class="prow${done ? ' full' : ''}"><b>${esc(x.n)}</b><div class="pbar"><i style="width:${w}%"></i></div><small>${x.rd} / ${x.t}${done ? ' - complete' : (x.rd && x.pr !== '' && x.pr !== null ? ' - ' + Number(x.pr).toFixed(0) + '% pass' : '')}</small></div>`; }).join('')}</div>`
+      : '<div class="card-box"><div class="muted">No class yet. Add classes in "Classes &amp; subjects" on the Home tab.</div></div>';
+    el.innerHTML = `${tabsHTML('status')}<div class="card-box"><h3>Result completion</h3><div class="stat3"><div><b>${P.prog.length}</b><small>classes</small></div><div><b>${full}</b><small>classes complete</small></div><div><b>${P.ready} / ${P.nStu}</b><small>students ready</small></div></div></div>
+      ${bars}<div class="muted" style="margin:4px 6px">A student counts as ready when marks (or Absent) are entered for every subject.</div>`;
+    bindTabs(el);
+  }
+};
+/* ================= APP THEMES (per phone, screen only) ================= */
+const THEMES = [['default', 'Sapphire (default)', '#2347C5', '#12B8A2', '#F4F7FD'], ['emerald', 'Emerald Garden', '#0B7A5A', '#E3A92F', '#EDF6F1'], ['violet', 'Royal Violet', '#5B2BD0', '#EC4899', '#F3EFFC'],
+  ['sunset', 'Sunset Glow', '#D9480F', '#F59E0B', '#FFF3EA'], ['rose', 'Rose Gold', '#B5476B', '#C9A24B', '#FBF0F3'], ['midnight', 'Midnight Dark', '#0A1024', '#6C97FF', '#0A1024']];
+function curTheme() { let t = 'default'; try { t = localStorage.getItem('rcs.theme') || 'default'; } catch (e) {} return THEMES.some(x => x[0] === t) ? t : 'default'; }
+function applyTheme(k) {
+  if (!THEMES.some(x => x[0] === k)) k = 'default';
+  if (k === 'default') document.documentElement.removeAttribute('data-th'); else document.documentElement.setAttribute('data-th', k);
+  try { localStorage.setItem('rcs.theme', k); } catch (e) {}
+  const m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', THEMES.find(x => x[0] === k)[4]);
+}
+function themeCardHTML() {
+  const cur = curTheme();
+  return `<div class="card-box"><h3>App theme</h3><div class="muted">Changes the look of the app on this phone only. Printed cards, statements and PDF files are not affected.</div>
+    <div class="thm">${THEMES.map(t => `<button type="button" class="thb${cur === t[0] ? ' on' : ''}" data-theme="${t[0]}"><span class="sw" style="background:linear-gradient(135deg,${t[2]},${t[3]})"></span><span>${esc(t[1])}</span></button>`).join('')}</div></div>`;
+}
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.thb[data-theme]'); if (!b) return; applyTheme(b.dataset.theme); $$('.thb').forEach(x => x.classList.toggle('on', x === b)); });
+applyTheme(curTheme());
 
 /* ================= HOME ================= */
 SCREENS.home = {
@@ -755,20 +947,17 @@ SCREENS.home = {
     const prog = D.classes.map(c => { let rd = 0, pr = ''; try { const cp = computeClass(c); rd = cp.rows.filter(r => ['PASS', 'FAIL', 'ABSENT'].includes(r.status)).length; pr = cp.stats.result; } catch (e) {} return { n: c.name, t: c.students.length, rd, pr }; });
     const ready = prog.reduce((a, x) => a + x.rd, 0);
     const pc0 = nStu ? Math.round(ready / nStu * 100) : 0;
-    const progHTML = prog.length ? `<div class="card-box prog" style="margin-top:14px"><h3>Result progress <span class="pill">${pc0}% overall</span></h3>
-      <div class="prow all"><b>All classes</b><div class="pbar"><i style="width:${pc0}%"></i></div><small>${ready} / ${nStu} students</small></div>
-      ${prog.map(x => { const w = x.t ? Math.round(x.rd / x.t * 100) : 0; return `<div class="prow"><b>${esc(x.n)}</b><div class="pbar"><i style="width:${w}%"></i></div><small>${x.rd} / ${x.t}${x.rd && x.pr !== '' && x.pr !== null ? ' - ' + Number(x.pr).toFixed(0) + '% pass' : ''}</small></div>`; }).join('')}</div>` : '';
     const pc = pc0, hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening';
-    el.innerHTML = `${warn}<div class="hero2"><div><div class="hgreet">${greet}</div><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div></div>
+    el.innerHTML = `${tabsHTML('home')}${warn}<div class="hero2"><div><div class="hgreet">${greet}</div><div class="hname">${esc(name)}</div><div class="hsub">${esc(D.settings.term)} - ${esc(D.settings.session)}</div></div>
       <div class="ring" title="${ready} of ${nStu} students have complete results"><svg viewBox="0 0 80 80"><circle class="rt" cx="40" cy="40" r="34"/><circle class="rv" cx="40" cy="40" r="34" pathLength="100" style="--v:${pc}"/></svg><div class="rn"><b>${pc}%</b><small>results ready</small></div></div>
       <div class="hchips"><span>${ic('classes')} ${D.classes.length} class(es)</span><span>${ic('students')} ${nStu} student(s)</span><span>${ic('camera')} ${Object.keys(PH.m).length} photo(s)</span><span>${ic('user')} ${role}</span></div>
       <div class="hstat"><span id="syncst" data-st="${CLOUD.state}">${esc(syncText())}</span>${chip}</div></div>
-    ${progHTML}
     ${groups.map(g => `<div class="sec">${g[0]}</div><div class="tiles">${g[1].map(k => { const c = TILE_COLORS[k] || ['#2F5597', '#4C7BD1']; return `<div class="tile" tabindex="0" role="button" data-go="${k}" style="--c1:${c[0]};--c2:${c[1]}"><div class="ic">${ic(k)}</div><div><div class="tl">${T[k][0]}</div><div class="td">${T[k][1]}</div></div></div>`; }).join('')}</div>`).join('')}
     <button class="btn alt lo" id="logout" style="width:100%;margin-top:22px">${ic('logout')} Log out</button>
     <div class="muted" style="text-align:center;margin-top:14px">Developer : Ahmed Fraz</div>${regGet() ? `<div class="muted" style="text-align:center">Registered: ${esc(regGet().school)} - <a id="regEdit">Edit details</a></div>` : ''}
     <div id="inst"></div>`;
     $('#logout').onclick = () => { showLogin(); };
+    bindTabs(el); { const rg = $('.ring', el); if (rg) rg.onclick = () => go('status', {}, true); }
     if ($('#regEdit')) $('#regEdit').onclick = () => showRegister(true);
     $$('.tile', el).forEach(t => { t.onclick = () => go(t.dataset.go); t.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(t.dataset.go); } }; });
     if (window._deferredInstall) { $('#inst').innerHTML = '<button class="btn alt" id="instBtn" style="width:100%;margin-top:12px">Install this app on the phone</button>'; $('#instBtn').onclick = () => { window._deferredInstall.prompt(); window._deferredInstall = null; }; }
@@ -791,6 +980,7 @@ SCREENS.settings = {
     const S = D.settings;
     const f = (id, label, val, type) => `<label>${label}</label><input id="${id}" type="${type || 'text'}" value="${esc(val)}">`;
     el.innerHTML = `
+    ${themeCardHTML()}
     <div class="card-box"><h3>General</h3>
       ${f('school', 'School name (without city)', S.school)}${f('term', 'Examination / Term (e.g. MID TERM)', S.term)}${f('session', 'Session', S.session)}
       <div class="row"><div>${f('passPct', 'Subject pass %', S.passPct, 'number')}</div><div>${f('failLimit', 'Failed subjects = FAIL', S.failLimit, 'number')}</div></div>
@@ -815,7 +1005,7 @@ ${isAdmin() ? `
     <div class="card-box"><h3>Software licence (expiry date)</h3><div class="muted" id="licst"></div>
       <label>Software works until (date)</label><input type="date" id="lexp" value="${esc((getLicense() || {}).expiry || '')}">
       <button class="btn" id="lsave">Save expiry date</button><button class="btn alt" id="lnone">No expiry</button><button class="btn alt" id="lshare">Share licence file</button>
-      <div class="muted">After the expiry date, users with the normal login cannot open the app. This app has a built-in expiry date of ' + fmtDate(DEFAULT_EXPIRY) + ' that stays in force until you save a new date here. The administrator can always log in. Send the licence file to teachers if their phone needs the new date.</div></div>
+      <div class="muted">After the expiry date, users with the normal login cannot open the app. This app has a built-in expiry date of ${esc(fmtDate(DEFAULT_EXPIRY))} that stays in force until you save a new date here. The administrator can always log in. Send the licence file to teachers if their phone needs the new date.</div></div>
     <div class="card-box"><h3>User passwords</h3><div class="muted">Only the admin can change passwords. Users: <b>admin</b>, <b>Head</b> (supervisor), <b>wws</b> (user).</div>
       <label>Account</label><select id="pwu"><option value="admin">admin</option><option value="head">Head (supervisor)</option><option value="wws">wws (user)</option></select>
       <label>New password</label><input id="pw1" type="password" autocomplete="new-password"><label>Confirm new password</label><input id="pw2" type="password" autocomplete="new-password">
@@ -1392,8 +1582,8 @@ async function cardsXlsx(comp, list) {
 /* ================= PRINT HELPERS ================= */
 function fitSchool(root) {
   $$('.sch', root).forEach(el => {
-    const box = el.parentElement; let size = 30; el.style.fontSize = size + 'pt';
-    while (el.offsetWidth > box.clientWidth - 4 && size > 12) { size -= 0.5; el.style.fontSize = size + 'pt'; }
+    const box = el.parentElement, mf = Number(D.settings.cardFsSch) > 0; let size = mf ? Math.min(60, Number(D.settings.cardFsSch)) : 30; el.style.fontSize = size + 'pt';
+    while (el.offsetWidth > box.clientWidth - 4 && size > (mf ? 6 : 12)) { size -= 0.5; el.style.fontSize = size + 'pt'; }
   });
 }
 function doPrint(html, orient) {
@@ -1409,17 +1599,19 @@ function schoolTitle() { const S = D.settings; return esc(S.school) + (S.city ? 
 const pctTxt = p => (p === null || p === undefined || p === '') ? '-' : Number(p).toFixed(2) + '%';
 
 /* ================= CARD ================= */
-const CARD_SCHEMES = ['Classic Navy', 'Emerald Green', 'Royal Maroon (serif, double frame)', 'Modern Teal', 'Charcoal & Gold (frame)', 'Sky Blue Header Band', 'Royal Purple', 'Bold Orange Header', 'Black & White (ink saver)', 'Green & Gold Certificate Frame'];
+const FZ_KEYS = [['School name', 'cardFsSch', 60], ['City', 'cardFsCity', 40], ['Address', 'cardFsAdr', 40], ['Contact', 'cardFsCon', 40], ['Exam', 'cardFsTerm', 40], ['Session', 'cardFsSes', 40]];
+const CARD_SCHEMES = ['Classic Navy', 'Emerald Green', 'Royal Maroon (serif, double frame)', 'Modern Teal', 'Charcoal & Gold (frame)', 'Sky Blue Header Band', 'Royal Purple', 'Bold Orange Header', 'Black & White (ink saver)', 'Green & Gold Certificate Frame', 'Hairline Minimal (ink saver - no fills)', 'Soft Grey Lines (ink saver - grey only)'];
 const STM_SCHEMES = ['Classic Navy', 'Green Zebra Rows', 'Maroon Formal (serif)', 'Compact Black & White', 'Modern Teal Header'];
 const NATIVE_HDR_MM = 38; /* height the printed school header normally takes */
 const clampN = (v, a, b, d) => { v = Number(v); return isFinite(v) && v > 0 ? Math.min(b, Math.max(a, Math.round(v))) : d; };
 function cardHTML(comp, r, firstPct, ov) {
   const S = D.settings, c = comp.cls;
   const o = Object.assign({ scheme: S.cardScheme, hdr: S.cardHdr, space: S.cardSpace, title: S.cardSpaceTitle, tpl: S.cardTpl }, ov || {});
-  const sch = clampN(o.scheme, 1, 10, 1), spaceMode = o.hdr === 'space', tpl = clampN(o.tpl, 1, 6, 1), mm = (v, mx) => { v = Number(v); return isFinite(v) && v > 0 ? Math.min(mx, v) : 0; }, mL = mm(S.cardML, 40), mR = mm(S.cardMR, 40), mB = mm(S.cardMB, 60);
+  const sch = clampN(o.scheme, 1, CARD_SCHEMES.length, 1), spaceMode = o.hdr === 'space', tpl = clampN(o.tpl, 1, CARD_TEMPLATES.length, 1), mm = (v, mx) => { v = Number(v); return isFinite(v) && v > 0 ? Math.min(mx, v) : 0; }, mL = mm(S.cardML, 40), mR = mm(S.cardMR, 40), mB = mm(S.cardMB, 60);
   const gap = clampN(o.space, 10, 100, 45) - 6; /* the page already has a 6 mm margin */
   const extra = spaceMode ? Math.min(20, Math.max(0, gap - NATIVE_HDR_MM)) : 0; /* give rows back the extra height the space takes */
-  const titleTxt = esc((S.term + ' Examination - Session ' + S.session).toUpperCase());
+  const fz = k => { const v = Number(S[k]); return v > 0 ? ` style="font-size:${Math.min(60, v)}pt"` : ''; };
+  const titleTxt = `<span${fz('cardFsTerm')}>${esc((S.term + ' Examination').toUpperCase())}</span> - <span${fz('cardFsSes')}>${esc(('Session ' + S.session).toUpperCase())}</span>`;
   const L = S.leftLogo ? `<img src="${S.leftLogo}">` : '', R = S.rightLogo ? `<img src="${S.rightLogo}">` : '';
   const rows = comp.subs.map((s, j) => { const x = r.sj[j]; const bad = x.res === 'FAIL' || x.res === 'ABSENT';
     return `<div class="tr"><div>${j + 1}</div><div>${esc(s.name)}</div><div>${esc(s.total)}</div><div class="${bad ? 'fail' : ''}">${x.v === 'A' ? 'Absent' : esc(x.v)}</div><div class="${bad ? 'fail' : ''}">${x.sp === null ? '-' : x.sp.toFixed(2) + '%'}</div><div class="${x.res === 'PASS' ? 'pass' : 'fail'}">${x.res}</div><div>${esc(x.gr)}</div></div>`; }).join('');
@@ -1430,8 +1622,8 @@ function cardHTML(comp, r, firstPct, ov) {
   const headHTML = spaceMode
     ? `<div class="hsp" style="height:${gap}mm"></div>${Number(o.title) ? `<div class="exm hx">${titleTxt}</div>` : ''}`
     : `<div class="chead"><div class="lg">${L}</div><div class="tx"><div class="sch">${esc(S.school)}</div>
-      ${S.city ? `<div class="cty">${esc(S.city)}</div>` : ''}${S.address ? `<div class="adr">${esc(S.address)}</div>` : ''}
-      <div class="con">Contact: ${esc(S.contact)} &nbsp;&nbsp;&nbsp;&nbsp; Email: ${esc(S.email)}</div>
+      ${S.city ? `<div class="cty"${fz('cardFsCity')}>${esc(S.city)}</div>` : ''}${S.address ? `<div class="adr"${fz('cardFsAdr')}>${esc(S.address)}</div>` : ''}
+      <div class="con"${fz('cardFsCon')}>Contact: ${esc(S.contact)} &nbsp;&nbsp;&nbsp;&nbsp; Email: ${esc(S.email)}</div>
       <div class="exm">${titleTxt}</div></div><div class="lg r">${R}</div></div>`;
   return `<div class="card cs${sch} tp${tpl} sheetP" style="box-sizing:border-box;padding:0 ${mR}mm 0 ${mL}mm"><div class="cdata" style="${extra ? 'height:' + (199.5 + extra) + 'mm' : ''}">
     ${headHTML}
@@ -1477,12 +1669,18 @@ SCREENS.cards = {
         <div id="rg" class="row" style="display:none"><div><label>From roll</label><input id="rf" type="number" value="1"></div><div><label>To roll</label><input id="rt" type="number" value="${c.students.length}"></div></div>
         <div id="on" style="display:none"><label>Student</label><select id="os">${c.students.map((s, i) => `<option value="${i + 1}">${i + 1}. ${esc(s.name)}</option>`).join('')}</select></div>
         <div class="card-box" style="background:#F7F9FC;margin:8px 0">
-          <label style="margin-top:0">Card design (10 schemes)</label><select id="csch">${CARD_SCHEMES.map((n, i) => `<option value="${i + 1}"${(+D.settings.cardScheme || 1) === i + 1 ? ' selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
+          <label style="margin-top:0">Card design (${CARD_SCHEMES.length} schemes)</label><select id="csch">${CARD_SCHEMES.map((n, i) => `<option value="${i + 1}"${(+D.settings.cardScheme || 1) === i + 1 ? ' selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
           <label>Student photo on card</label><select id="cph"><option value="1"${Number(D.settings.cardPhoto === undefined ? 1 : D.settings.cardPhoto) ? ' selected' : ''}>Print photo when available (${PH.count(c)} of ${c.students.length})</option><option value="0"${Number(D.settings.cardPhoto === undefined ? 1 : D.settings.cardPhoto) ? '' : ' selected'}>Do not print photos</option></select>
           <label>Layout template (table and page style)</label><select id="ctp">${CARD_TEMPLATES.map((n, i) => `<option value="${i + 1}"${(+D.settings.cardTpl || 1) === i + 1 ? ' selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
           <div class="row"><div><label>Left margin (mm)</label><input id="cml" type="number" min="0" max="40" value="${esc(D.settings.cardML || 0)}"></div><div><label>Right margin (mm)</label><input id="cmr" type="number" min="0" max="40" value="${esc(D.settings.cardMR || 0)}"></div></div>
           <label>Bottom margin (mm) - raises the signature line</label><input id="cmb" type="number" min="0" max="60" value="${esc(D.settings.cardMB || 0)}">
-          <button class="btn alt small" id="gal">Compare all 10 designs</button>
+          <details class="fsd"${FZ_KEYS.some(k => D.settings[k[1]]) ? ' open' : ''}><summary>Text sizes on the card (pt)</summary>
+            <div class="muted">Leave a box empty for the standard size. The school name is only made smaller if it is too long to fit between the logos.</div>
+            <div class="row"><div><label>School name</label><input id="fz_cardFsSch" type="number" min="6" max="60" placeholder="auto (30)" value="${esc(D.settings.cardFsSch || '')}"></div><div><label>City</label><input id="fz_cardFsCity" type="number" min="6" max="40" placeholder="14" value="${esc(D.settings.cardFsCity || '')}"></div></div>
+            <div class="row"><div><label>Address</label><input id="fz_cardFsAdr" type="number" min="6" max="40" placeholder="14" value="${esc(D.settings.cardFsAdr || '')}"></div><div><label>Contact / email line</label><input id="fz_cardFsCon" type="number" min="6" max="40" placeholder="12" value="${esc(D.settings.cardFsCon || '')}"></div></div>
+            <div class="row"><div><label>Exam / term (e.g. MID TERM)</label><input id="fz_cardFsTerm" type="number" min="6" max="40" placeholder="16" value="${esc(D.settings.cardFsTerm || '')}"></div><div><label>Session</label><input id="fz_cardFsSes" type="number" min="6" max="40" placeholder="16" value="${esc(D.settings.cardFsSes || '')}"></div></div>
+            <button class="btn alt small" id="fzr">Reset to standard sizes</button></details>
+          <button class="btn alt small" id="gal">Compare all ${CARD_SCHEMES.length} designs</button>
           <label>Header on the printout</label><select id="hdm"><option value="print"${D.settings.cardHdr !== 'space' ? ' selected' : ''}>Print school header (with logos)</option><option value="space"${D.settings.cardHdr === 'space' ? ' selected' : ''}>Leave blank space (letterhead paper)</option></select>
           <div id="hsr" style="display:${D.settings.cardHdr === 'space' ? 'block' : 'none'}"><div class="row"><div><label>Space from top edge of paper (mm)</label><input id="hsp" type="number" min="10" max="100" value="${esc(D.settings.cardSpace || 45)}"></div>
             <div><label>Exam title line</label><select id="hst"><option value="1"${Number(D.settings.cardSpaceTitle) ? ' selected' : ''}>Print below the space</option><option value="0"${Number(D.settings.cardSpaceTitle) ? '' : ' selected'}>Do not print</option></select></div></div>
@@ -1494,6 +1692,8 @@ SCREENS.cards = {
       $('#mode').onchange = () => { $('#rg').style.display = $('#mode').value === 'range' ? 'flex' : 'none'; $('#on').style.display = $('#mode').value === 'one' ? 'block' : 'none'; };
       const setOpt = (k, v) => { D.settings[k] = v; save(); if ($('#prev .prevInner')) $('#pv').onclick(); };
       $('#csch').onchange = e => setOpt('cardScheme', +e.target.value);
+      FZ_KEYS.forEach(k => { $('#fz_' + k[1]).onchange = e => { const t = e.target.value.trim(); if (t === '') return setOpt(k[1], ''); const v = Math.min(k[2], Math.max(6, Math.round(+t) || 6)); e.target.value = v; setOpt(k[1], v); }; });
+      $('#fzr').onclick = () => { FZ_KEYS.forEach(k => { D.settings[k[1]] = ''; }); save(); drawOpt(); if ($('#prev .prevInner')) $('#pv').onclick(); toast('Standard text sizes restored'); };
       $('#hdm').onchange = e => { $('#hsr').style.display = e.target.value === 'space' ? 'block' : 'none'; setOpt('cardHdr', e.target.value); };
       $('#hsp').onchange = e => setOpt('cardSpace', clampN(e.target.value, 10, 100, 45));
       $('#hst').onchange = e => setOpt('cardSpaceTitle', +e.target.value);
@@ -1503,7 +1703,7 @@ SCREENS.cards = {
       $('#gal').onclick = () => {
         const real = cardsFor(comp, () => true), sm = real.length ? null : sampleCardParts();
         $('#prev').innerHTML = '<div class="card-box"><b>Tap a design to choose it</b>' + (sm ? '<div class="muted">Showing sample data - no student of this class has complete marks yet.</div>' : '') + '</div><div class="gal" id="galg"></div>';
-        const first = comp.holders.length ? pctTxt(comp.holders[0].pct) : '-', sel = clampN(D.settings.cardScheme, 1, 10, 1);
+        const first = comp.holders.length ? pctTxt(comp.holders[0].pct) : '-', sel = clampN(D.settings.cardScheme, 1, CARD_SCHEMES.length, 1);
         const one = k => sm ? cardHTML(sm.comp, sm.r, sm.first, { scheme: k }) : cardsFor(comp, () => true, { scheme: k })[0];
         $('#galg').innerHTML = CARD_SCHEMES.map((n, i) => `<div class="gcell${sel === i + 1 ? ' on' : ''}" data-k="${i + 1}"><div class="gbox"><div class="gin">${one(i + 1)}</div></div><div class="gl">${i + 1}. ${esc(n)}</div></div>`).join('');
         const probe = document.createElement('div'); probe.style.cssText = 'width:198mm;position:absolute;visibility:hidden'; document.body.appendChild(probe); const wpx = probe.offsetWidth; probe.remove();
@@ -1704,6 +1904,40 @@ const PH = {
     if (!ok) { try { localStorage.setItem('rcs.ph.' + id, d); } catch (e) { toast('Photo could not be stored on this device'); } } },
   del(id) { delete PH.m[id]; if (PH.db) { try { PH.db.transaction('p', 'readwrite').objectStore('p').delete(id); } catch (e) {} } try { localStorage.removeItem('rcs.ph.' + id); } catch (e) {} },
   count: c => c.students.filter(s => PH.m[s.id]).length,
+  BGP: ['#7EC8F2', '#FFFFFF', '#E3E3E3', '#BFE8C6', '#F6D58E', '#F2A7A7'],
+  bgPrefs() { const S = D.settings; return { on: !!Number(S.photoBg), col: /^#[0-9a-f]{6}$/i.test(S.photoBgCol || '') ? S.photoBgCol : PH.BGP[0], tol: Math.min(90, Math.max(15, Number(S.photoBgTol) || 45)) }; },
+  /* Replaces the plain wall behind the person with a colour. Looks at the edge of the picture to learn the wall colour,
+     paints only the area joined to the edge, softens the border, and leaves the photo untouched if no plain wall is found. Returns true if it changed the picture. */
+  bgFill(cv, hex, tol) {
+    if (!/^#[0-9a-f]{6}$/i.test(hex || '')) hex = PH.BGP[0];
+    const w = cv.width, h = cv.height, g = cv.getContext('2d'), im = g.getImageData(0, 0, w, h), d = im.data, N = w * h;
+    const bw = Math.max(3, Math.round(w * .03)), lim = Math.round(h * .7), R = [], G = [], B = [];
+    const take = (x, y) => { const i = (y * w + x) * 4; R.push(d[i]); G.push(d[i + 1]); B.push(d[i + 2]); };
+    for (let y = 0; y < lim; y += 2) for (let x = 0; x < bw; x++) { take(x, y); take(w - 1 - x, y); }
+    for (let x = bw; x < w - bw; x += 2) for (let y = 0; y < bw * 2; y++) take(x, y);
+    const med = a => { a.sort((p, q) => p - q); return a[a.length >> 1]; };
+    const br = med(R), bg = med(G), bb = med(B), T2 = tol * tol;
+    const dist = i => { const dr = d[i] - br, dg = d[i + 1] - bg, db = d[i + 2] - bb; return dr * dr + dg * dg + db * db; };
+    const m = new Uint8Array(N), st = []; let cnt = 0;
+    const add = p => { if (!m[p] && dist(p * 4) <= T2) { m[p] = 1; st.push(p); cnt++; } };
+    for (let x = 0; x < w; x++) add(x);
+    for (let y = 0; y < lim; y++) { add(y * w); add(y * w + w - 1); }
+    while (st.length) { const p = st.pop(), x = p % w, y = (p / w) | 0; if (x > 0) add(p - 1); if (x < w - 1) add(p + 1); if (y > 0) add(p - w); if (y < h - 1) add(p + w); }
+    const ratio = cnt / N; if (ratio < .06 || ratio > .93) return false;
+    /* grow one pixel into edge pixels that still look like the wall, then soften */
+    const T3 = T2 * 2.4, a = new Float32Array(N);
+    for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) { const p = y * w + x; if (m[p]) { a[p] = 1; continue; } if ((m[p - 1] || m[p + 1] || m[p - w] || m[p + w]) && dist(p * 4) <= T3) a[p] = 1; }
+    for (let x = 0; x < w; x++) { if (m[x]) a[x] = 1; if (m[(h - 1) * w + x]) a[(h - 1) * w + x] = 1; }
+    for (let y = 0; y < h; y++) { if (m[y * w]) a[y * w] = 1; if (m[y * w + w - 1]) a[y * w + w - 1] = 1; }
+    const t = new Float32Array(N);
+    for (let pass = 0; pass < 2; pass++) {
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const p = y * w + x; t[p] = ((x > 0 ? a[p - 1] : a[p]) + a[p] + (x < w - 1 ? a[p + 1] : a[p])) / 3; }
+      for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const p = y * w + x; a[p] = ((y > 0 ? t[p - w] : t[p]) + t[p] + (y < h - 1 ? t[p + w] : t[p])) / 3; }
+    }
+    const cr = parseInt(hex.slice(1, 3), 16), cg = parseInt(hex.slice(3, 5), 16), cb = parseInt(hex.slice(5, 7), 16);
+    for (let p = 0; p < N; p++) { const k = a[p]; if (k > 0.004) { const i = p * 4; d[i] = d[i] * (1 - k) + cr * k; d[i + 1] = d[i + 1] * (1 - k) + cg * k; d[i + 2] = d[i + 2] * (1 - k) + cb * k; } }
+    g.putImageData(im, 0, 0); return true;
+  },
   ini: n => String(n || '').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || '?',
   av(st, k) { const d = PH.m[st.id]; return `<span class="av ${k || ''}">${d ? `<img src="${d}" alt="">` : esc(PH.ini(st.name))}</span>`; },
   async load(file) {
@@ -1721,10 +1955,16 @@ const PH = {
   },
   /* crop editor: drag = move, pinch / wheel / slider = zoom, rotate, 3:4 portrait output 360x480 */
   edit(src, done) {
-    let rot = 0, s0 = 1, s = 1, z = 1, cx = 0, cy = 0;
+    let rot = 0, s0 = 1, s = 1, z = 1, cx = 0, cy = 0, bgSchedule = () => {};
+    const pf = PH.bgPrefs();
     const m = modal(`<h3>Adjust photo</h3><div class="muted">Drag to move, pinch or slide to zoom.</div><div class="cw"><canvas id="pc"></canvas></div>
       <div class="zr"><button id="zm" aria-label="Zoom out">&minus;</button><input type="range" id="pz" min="100" max="400" value="100"><button id="zp" aria-label="Zoom in">+</button></div>
       <div class="acts" style="margin-top:4px"><button class="btn alt small lo" id="pr">${ic('rotate')} Rotate</button><button class="btn alt small" id="ps">Reset</button></div>
+      <div class="bgbox"><label class="ckl"><input type="checkbox" id="bgon"${pf.on ? ' checked' : ''}> Auto-colour the photo background</label>
+        <div id="bgopt" style="display:${pf.on ? 'block' : 'none'}"><div class="muted">Works best when the photo was taken in front of a plain wall. Your choice is remembered for the next photos.</div>
+          <div class="bgsw">${PH.BGP.map(c => `<button type="button" class="bgs${c.toLowerCase() === pf.col.toLowerCase() ? ' on' : ''}" data-c="${c}" style="background:${c}" aria-label="Colour ${c}"></button>`).join('')}<input type="color" id="bgc" value="${pf.col}" aria-label="Other colour"></div>
+          <label style="margin-top:4px">Sensitivity: <b id="bgv">${pf.tol}</b> <span class="muted">(raise it if old background is left behind; lower it if the person is being coloured)</span></label><input type="range" id="bgt" min="15" max="90" value="${pf.tol}">
+          <div class="bgrow"><canvas id="bgp" width="180" height="240"></canvas><div class="muted" id="bgm"></div></div></div></div>
       <div class="acts"><button class="btn alt" id="pcx">Cancel</button><button class="btn" id="pok">Use photo</button></div>`);
     const cv = $('#pc', m), g = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1);
     let VW = Math.min(300, innerWidth - 72), VH = VW * 4 / 3; if (VH > innerHeight * .46) { VH = innerHeight * .46; VW = VH * .75; }
@@ -1732,7 +1972,7 @@ const PH = {
     const dims = () => rot % 2 ? [src.height, src.width] : [src.width, src.height];
     const clamp = () => { const d = dims(), hw = d[0] * s / 2, hh = d[1] * s / 2; cx = Math.min(hw, Math.max(VW - hw, cx)); cy = Math.min(hh, Math.max(VH - hh, cy)); };
     const paint = (c, k) => { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#fff'; c.fillRect(0, 0, VW * k, VH * k); c.translate(cx * k, cy * k); c.rotate(rot * Math.PI / 2); c.scale(s * k, s * k); c.drawImage(src, -src.width / 2, -src.height / 2); c.restore(); };
-    const draw = () => { clamp(); $('#pz', m).value = Math.round(z * 100); paint(g, dpr); };
+    const draw = () => { clamp(); $('#pz', m).value = Math.round(z * 100); paint(g, dpr); bgSchedule(); };
     const setZ = (nz, px, py) => { nz = Math.min(4, Math.max(1, nz)); const ns = s0 * nz; cx = px - (px - cx) * ns / s; cy = py - (py - cy) * ns / s; s = ns; z = nz; };
     const reset = () => { const d = dims(); s0 = Math.max(VW / d[0], VH / d[1]); z = 1; s = s0; cx = VW / 2; cy = VH / 2; draw(); };
     const P = new Map();
@@ -1747,7 +1987,22 @@ const PH = {
     $('#zm', m).onclick = () => { setZ(z / 1.2, VW / 2, VH / 2); draw(); }; $('#zp', m).onclick = () => { setZ(z * 1.2, VW / 2, VH / 2); draw(); };
     $('#pr', m).onclick = () => { rot = (rot + 1) % 4; reset(); }; $('#ps', m).onclick = () => { rot = 0; reset(); };
     $('#pcx', m).onclick = () => m.close();
-    $('#pok', m).onclick = () => { const o = document.createElement('canvas'); o.width = 360; o.height = 480; paint(o.getContext('2d'), 360 / VW); const d = o.toDataURL('image/jpeg', .86); m.close(); done(d); };
+    let bgOn = pf.on, bgCol = pf.col, bgTol = pf.tol, bgT = 0;
+    const bgSave = () => { const S = D.settings; S.photoBg = bgOn ? 1 : 0; S.photoBgCol = bgCol; S.photoBgTol = bgTol; save(); };
+    const bgPrev = () => { $('#bgopt', m).style.display = bgOn ? 'block' : 'none'; if (!bgOn) return;
+      const o = document.createElement('canvas'); o.width = 180; o.height = 240; paint(o.getContext('2d'), 180 / VW);
+      const ok = PH.bgFill(o, bgCol, bgTol); $('#bgp', m).getContext('2d').drawImage(o, 0, 0);
+      $('#bgm', m).textContent = ok ? 'Background coloured. This small picture shows how the photo will be saved.' : 'A plain background was not found, so this photo will be kept as it is. Try a higher sensitivity or move the picture.'; };
+    bgSchedule = () => { clearTimeout(bgT); if (bgOn) bgT = setTimeout(bgPrev, 140); };
+    $('#bgon', m).onchange = e => { bgOn = e.target.checked; bgSave(); bgPrev(); };
+    const pick = c => { bgCol = c; $('#bgc', m).value = c; $$('.bgs', m).forEach(b => b.classList.toggle('on', b.dataset.c.toLowerCase() === c.toLowerCase())); bgSave(); bgPrev(); };
+    $$('.bgs', m).forEach(b => b.onclick = () => pick(b.dataset.c));
+    $('#bgc', m).oninput = e => pick(e.target.value);
+    $('#bgt', m).oninput = e => { bgTol = +e.target.value; $('#bgv', m).textContent = bgTol; bgSchedule(); };
+    $('#bgt', m).onchange = () => bgSave();
+    $('#pok', m).onclick = () => { const o = document.createElement('canvas'); o.width = 360; o.height = 480; paint(o.getContext('2d'), 360 / VW);
+      if (bgOn && !PH.bgFill(o, bgCol, bgTol)) toast('Plain background not found - photo kept as it is');
+      const d = o.toDataURL('image/jpeg', .86); m.close(); done(d); };
     reset();
   },
   /* student profile: name, father name and photo (take / upload / re-crop / remove) */
@@ -1772,7 +2027,7 @@ const PH = {
 const REG_KEY = 'rcs.reg', REG_SENT = 'rcs.reg.sent';
 /* Developer: paste a form/webhook URL here (Google Apps Script, Formspree, Firebase, etc.) to receive each registration as JSON. Leave empty to keep details on the device only. */
 const REGISTRATION = { endpoint: '' };
-const CARD_TEMPLATES = ['Classic Grid', 'Executive Lines', 'Modern Rounded', 'Formal Ledger (serif)', 'Minimal Elegant', 'Report Band'];
+const CARD_TEMPLATES = ['Classic Grid', 'Executive Lines', 'Modern Rounded', 'Formal Ledger (serif)', 'Minimal Elegant', 'Report Band', 'Ink Saver - Open Lines (no fills)', 'Ink Saver - Outline Box (no fills)'];
 function regGet() { try { return JSON.parse(localStorage.getItem(REG_KEY) || 'null'); } catch (e) { return null; } }
 function regSend(o) {
   if (!REGISTRATION.endpoint || !navigator.onLine) return;
